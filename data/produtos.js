@@ -1,0 +1,2646 @@
+window.PRODUTOS = [
+ {
+  "codigo": "CAP 0350/322",
+  "codigos": [],
+  "descricao": "Balcão 70cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Capri",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/CAP 0350-322/0350_BALCAO_70CM_2P_CAPRI.pdf"
+  ],
+  "origem": "0350_BALCAO_70CM_2P_CAPRI.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Moveis Filial, Cozinha Capri)"
+ },
+ {
+  "codigo": "CAP 0352/322",
+  "codigos": [],
+  "descricao": "Balcão de pia 120cm 3 portas / 2 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Capri",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/CAP 0352-322/0352_BALCAO_120CM_PIA_3P_2G_CAPRI.pdf"
+  ],
+  "origem": "0352_BALCAO_120CM_PIA_3P_2G_CAPRI.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Moveis Filial, Cozinha Capri)"
+ },
+ {
+  "codigo": "CAP 0356/322",
+  "codigos": [],
+  "descricao": "Armário 70cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Capri",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/CAP 0356-322/0356_ARM_70CM_2P_CAPRI.pdf"
+  ],
+  "origem": "0356_ARM_70CM_2P_CAPRI.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Moveis Filial, Cozinha Capri)"
+ },
+ {
+  "codigo": "CAP 0351/322",
+  "codigos": [],
+  "descricao": "Armário basculante 70cm 1 porta basculante",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Capri",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/CAP 0351-322/0351_ARM_70CM_1P_BASC_CAPRI.pdf"
+  ],
+  "origem": "0351_ARM_70CM_1P_BASC_CAPRI.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Moveis Filial, Cozinha Capri)"
+ },
+ {
+  "codigo": "CAP 0353/322",
+  "codigos": [],
+  "descricao": "Armário 120cm 3 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Capri",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/CAP 0353-322/0353_ARM_120CM_3P_CAPRI.pdf"
+  ],
+  "origem": "0353_ARM_120CM_3P_CAPRI.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Moveis Filial, Cozinha Capri)"
+ },
+ {
+  "codigo": "CAP 0355/322",
+  "codigos": [],
+  "descricao": "Paneleiro prof. simples 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Capri",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/CAP 0355-322/0355_PANELEIRO_40CM_2P_CAPRI.pdf"
+  ],
+  "origem": "0355_PANELEIRO_40CM_2P_CAPRI.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Moveis Filial, Cozinha Capri)"
+ },
+ {
+  "codigo": "CAP 0354/322",
+  "codigos": [],
+  "descricao": "Torre 70cm 4 portas + 2 nichos micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Capri",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/CAP 0354-322/0354_TORRE_70CM_4P_2_MICROONDAS_CAPRI.pdf"
+  ],
+  "origem": "0354_TORRE_70CM_4P_2_MICROONDAS_CAPRI.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Moveis Filial, Cozinha Capri)"
+ },
+ {
+  "codigo": "306",
+  "codigos": [
+   "306.670",
+   "306.672",
+   "306.673",
+   "306.674"
+  ],
+  "descricao": "GR Alpes 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/306-323/306-323_MOD_380MM_1P_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "306-323_MOD_380MM_1P_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "307",
+  "codigos": [
+   "307.670",
+   "307.672",
+   "307.673",
+   "307.674"
+  ],
+  "descricao": "GR Alpes mesa de cabeceira alta (dir/esq)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/307-324/307-324_MOD_MESA_DE_CABECEIRA_ALTA_2P_1G_ALPES_E_PARIS_rev_000.pdf"
+  ],
+  "origem": "307-324_MOD_MESA_DE_CABECEIRA_ALTA_2P_1G_ALPES_E_PARIS_rev_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "308",
+  "codigos": [
+   "308.670",
+   "308.672",
+   "308.673",
+   "308.674"
+  ],
+  "descricao": "GR Alpes 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/308-325/308-325_MOD_790MM_2P_2CAB_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "308-325_MOD_790MM_2P_2CAB_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "309",
+  "codigos": [
+   "309.670",
+   "309.672",
+   "309.673",
+   "309.674"
+  ],
+  "descricao": "GR Alpes 2 portas 4 gavetas 900mm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/309-326/309-326_MOD_900MM_2P_4G_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "309-326_MOD_900MM_2P_4G_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "310",
+  "codigos": [
+   "310.670",
+   "310.672",
+   "310.673",
+   "310.674"
+  ],
+  "descricao": "GR Alpes 3 portas 2 gavetas internas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/310-327/310-327_MOD_3P_2G_INTERNAS_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "310-327_MOD_3P_2G_INTERNAS_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "311",
+  "codigos": [
+   "311.670",
+   "311.672",
+   "311.673",
+   "311.674"
+  ],
+  "descricao": "GR Alpes 3 portas 4 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/311-328/311-328_MOD_3P_4G_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "311-328_MOD_3P_4G_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "312",
+  "codigos": [
+   "312.670",
+   "312.672",
+   "312.673",
+   "312.674"
+  ],
+  "descricao": "GR Alpes 2 portas de correr 3 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/312-329/312_329_MOD_ALPES_PARIS_2P_CORRER_3G_INTERNAS_rev_000.pdf"
+  ],
+  "origem": "312_329_MOD_ALPES_PARIS_2P_CORRER_3G_INTERNAS_rev_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "312/E",
+  "codigos": [
+   "312/E.511",
+   "312/E.513",
+   "312/E.514",
+   "312/E.516"
+  ],
+  "descricao": "GR Alpes 2 portas de correr 3 gavetas c/ alumínio e espelho",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/312-329/312_329_MOD_ALPES_PARIS_2P_CORRER_3G_INTERNAS_rev_000.pdf"
+  ],
+  "origem": "312_329_MOD_ALPES_PARIS_2P_CORRER_3G_INTERNAS_rev_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "341",
+  "codigos": [
+   "341.670",
+   "341.672",
+   "341.673",
+   "341.674"
+  ],
+  "descricao": "GR Alpes 4 portas 4 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/341-340/341-340_MOD_4P_4G_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "341-340_MOD_4P_4G_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "313",
+  "codigos": [
+   "313.670",
+   "313.672",
+   "313.673",
+   "313.674"
+  ],
+  "descricao": "GR Alpes canto diagonal",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/313-330/313-330_MOD_CANTO_DIAGONAL_1P_ALPES_E_PARIS_REV-000.pdf",
+   "midia/Luciane Móveis/Filial/313-330/CANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "313-330_MOD_CANTO_DIAGONAL_1P_ALPES_E_PARIS_REV-000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)\nCANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris) — desenho de medidas dos cantos"
+ },
+ {
+  "codigo": "313/E",
+  "codigos": [
+   "313/E.501"
+  ],
+  "descricao": "GR Alpes canto diagonal c/ alumínio e espelho",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/313-330/313-330_MOD_CANTO_DIAGONAL_1P_ALPES_E_PARIS_REV-000.pdf",
+   "midia/Luciane Móveis/Filial/313-330/CANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "313-330_MOD_CANTO_DIAGONAL_1P_ALPES_E_PARIS_REV-000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)\nCANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris) — desenho de medidas dos cantos"
+ },
+ {
+  "codigo": "314",
+  "codigos": [
+   "314.670",
+   "314.672",
+   "314.673",
+   "314.674"
+  ],
+  "descricao": "GR Alpes canto reto",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/314-331/314-331_MOD_CANTO_RETO_1P_ALPES_E_PARIS_REV_000.pdf",
+   "midia/Luciane Móveis/Filial/314-331/CANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "314-331_MOD_CANTO_RETO_1P_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)\nCANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris) — desenho de medidas dos cantos"
+ },
+ {
+  "codigo": "314/E",
+  "codigos": [
+   "314/E.501"
+  ],
+  "descricao": "GR Alpes canto reto c/ alumínio e espelho",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/314-331/314-331_MOD_CANTO_RETO_1P_ALPES_E_PARIS_REV_000.pdf",
+   "midia/Luciane Móveis/Filial/314-331/CANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "314-331_MOD_CANTO_RETO_1P_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)\nCANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris) — desenho de medidas dos cantos"
+ },
+ {
+  "codigo": "315",
+  "codigos": [
+   "315.670",
+   "315.672",
+   "315.673",
+   "315.674"
+  ],
+  "descricao": "Aéreo Alpes solteiro 2 portas 0,97",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Aéreos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/315/315_PONTE_2P_097_ALPES.pdf"
+  ],
+  "origem": "315_PONTE_2P_097_ALPES.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "316",
+  "codigos": [
+   "316.670",
+   "316.672",
+   "316.673",
+   "316.674"
+  ],
+  "descricao": "Aéreo Alpes casal 3 portas 1,45",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Aéreos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/316-317/316_317_PONTE_3P_147_167_ALPES.pdf"
+  ],
+  "origem": "316_317_PONTE_3P_147_167_ALPES.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "317",
+  "codigos": [
+   "317.670",
+   "317.672",
+   "317.673",
+   "317.674"
+  ],
+  "descricao": "Aéreo Alpes casal 3 portas 1,65",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Aéreos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/316-317/316_317_PONTE_3P_147_167_ALPES.pdf"
+  ],
+  "origem": "316_317_PONTE_3P_147_167_ALPES.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "318",
+  "codigos": [
+   "318.670",
+   "318.672",
+   "318.673",
+   "318.674"
+  ],
+  "descricao": "GR Sapateira Alpes 50cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Complementos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/318-335/318-335_MOD_SAPATEIRA_500MM_1P_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "318-335_MOD_SAPATEIRA_500MM_1P_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "319",
+  "codigos": [
+   "319.670",
+   "319.672",
+   "319.673",
+   "319.674"
+  ],
+  "descricao": "Bancada de estudo Alpes 90cm 1 porta 1 gaveta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Alpes",
+  "categoria": "Complementos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/319-336/319-336_MOD_BANCADA_DE_ESTUDO_1P_1G_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "319-336_MOD_BANCADA_DE_ESTUDO_1P_1G_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "323",
+  "codigos": [
+   "323.772",
+   "323.773",
+   "323.774",
+   "323.775"
+  ],
+  "descricao": "GR Paris 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/306-323/306-323_MOD_380MM_1P_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "306-323_MOD_380MM_1P_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "324",
+  "codigos": [
+   "324.772",
+   "324.773",
+   "324.774",
+   "324.775"
+  ],
+  "descricao": "GR Paris mesa de cabeceira alta (dir/esq)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/307-324/307-324_MOD_MESA_DE_CABECEIRA_ALTA_2P_1G_ALPES_E_PARIS_rev_000.pdf"
+  ],
+  "origem": "307-324_MOD_MESA_DE_CABECEIRA_ALTA_2P_1G_ALPES_E_PARIS_rev_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "325",
+  "codigos": [
+   "325.772",
+   "325.773",
+   "325.774",
+   "325.775"
+  ],
+  "descricao": "GR Paris 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/308-325/308-325_MOD_790MM_2P_2CAB_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "308-325_MOD_790MM_2P_2CAB_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "326",
+  "codigos": [
+   "326.772",
+   "326.773",
+   "326.774",
+   "326.775"
+  ],
+  "descricao": "GR Paris 2 portas 4 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/309-326/309-326_MOD_900MM_2P_4G_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "309-326_MOD_900MM_2P_4G_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "327",
+  "codigos": [
+   "327.772",
+   "327.773",
+   "327.774",
+   "327.775"
+  ],
+  "descricao": "GR Paris 3 portas 2 gavetas internas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/310-327/310-327_MOD_3P_2G_INTERNAS_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "310-327_MOD_3P_2G_INTERNAS_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "328",
+  "codigos": [
+   "328.772",
+   "328.773",
+   "328.774",
+   "328.775"
+  ],
+  "descricao": "GR Paris 3 portas 4 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/311-328/311-328_MOD_3P_4G_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "311-328_MOD_3P_4G_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "329",
+  "codigos": [
+   "329.772",
+   "329.773",
+   "329.774",
+   "329.775"
+  ],
+  "descricao": "GR Paris 2 portas de correr 3 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/312-329/312_329_MOD_ALPES_PARIS_2P_CORRER_3G_INTERNAS_rev_000.pdf"
+  ],
+  "origem": "312_329_MOD_ALPES_PARIS_2P_CORRER_3G_INTERNAS_rev_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "329/E",
+  "codigos": [
+   "329/E.520",
+   "329/E.521",
+   "329/E.522",
+   "329/E.523"
+  ],
+  "descricao": "GR Paris 2 portas de correr 3 gavetas c/ alumínio e espelho",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/312-329/312_329_MOD_ALPES_PARIS_2P_CORRER_3G_INTERNAS_rev_000.pdf"
+  ],
+  "origem": "312_329_MOD_ALPES_PARIS_2P_CORRER_3G_INTERNAS_rev_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "340",
+  "codigos": [
+   "340.772",
+   "340.773",
+   "340.774",
+   "340.775"
+  ],
+  "descricao": "GR Paris 4 portas 4 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/341-340/341-340_MOD_4P_4G_ALPES_E_PARIS_REV_000.pdf"
+  ],
+  "origem": "341-340_MOD_4P_4G_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "330",
+  "codigos": [
+   "330.772",
+   "330.773",
+   "330.774",
+   "330.775"
+  ],
+  "descricao": "GR Paris canto diagonal",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/313-330/313-330_MOD_CANTO_DIAGONAL_1P_ALPES_E_PARIS_REV-000.pdf",
+   "midia/Luciane Móveis/Filial/313-330/CANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "313-330_MOD_CANTO_DIAGONAL_1P_ALPES_E_PARIS_REV-000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)\nCANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris) — desenho de medidas dos cantos"
+ },
+ {
+  "codigo": "330/E",
+  "codigos": [
+   "330/E.501"
+  ],
+  "descricao": "GR Paris canto diagonal c/ alumínio e espelho",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/313-330/313-330_MOD_CANTO_DIAGONAL_1P_ALPES_E_PARIS_REV-000.pdf",
+   "midia/Luciane Móveis/Filial/313-330/CANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "313-330_MOD_CANTO_DIAGONAL_1P_ALPES_E_PARIS_REV-000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)\nCANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris) — desenho de medidas dos cantos"
+ },
+ {
+  "codigo": "331",
+  "codigos": [
+   "331.772",
+   "331.773",
+   "331.774",
+   "331.775"
+  ],
+  "descricao": "GR Paris canto reto",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/314-331/314-331_MOD_CANTO_RETO_1P_ALPES_E_PARIS_REV_000.pdf",
+   "midia/Luciane Móveis/Filial/314-331/CANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "314-331_MOD_CANTO_RETO_1P_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)\nCANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris) — desenho de medidas dos cantos"
+ },
+ {
+  "codigo": "331/E",
+  "codigos": [
+   "331/E.501"
+  ],
+  "descricao": "GR Paris canto reto c/ alumínio e espelho",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/314-331/314-331_MOD_CANTO_RETO_1P_ALPES_E_PARIS_REV_000.pdf",
+   "midia/Luciane Móveis/Filial/314-331/CANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "314-331_MOD_CANTO_RETO_1P_ALPES_E_PARIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)\nCANTOS_DIAGONAL_E_RETO_-_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris) — desenho de medidas dos cantos"
+ },
+ {
+  "codigo": "332",
+  "codigos": [
+   "332.772",
+   "332.773",
+   "332.774",
+   "332.775"
+  ],
+  "descricao": "Aéreo Paris solteiro 1 porta basculante 0,97",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Aéreos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/332/332_PONTE_1P_BASECULANTE_097_PARIS.pdf"
+  ],
+  "origem": "332_PONTE_1P_BASECULANTE_097_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "333",
+  "codigos": [
+   "333.772",
+   "333.773",
+   "333.774",
+   "333.775"
+  ],
+  "descricao": "Aéreo Paris casal 2 portas basculantes 1,45",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Aéreos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/333-334/333_334_PONTE_2P_BASCULANTES_145_165_PARIS.pdf"
+  ],
+  "origem": "333_334_PONTE_2P_BASCULANTES_145_165_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "334",
+  "codigos": [
+   "334.772",
+   "334.773",
+   "334.774",
+   "334.775"
+  ],
+  "descricao": "Aéreo Paris casal 2 portas basculantes 1,65",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Aéreos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/333-334/333_334_PONTE_2P_BASCULANTES_145_165_PARIS.pdf"
+  ],
+  "origem": "333_334_PONTE_2P_BASCULANTES_145_165_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "335",
+  "codigos": [
+   "335.772",
+   "335.773",
+   "335.774",
+   "335.775"
+  ],
+  "descricao": "GR Sapateira Paris 50cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Complementos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/318-335/318-335_MOD_SAPATEIRA_500MM_1P_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "318-335_MOD_SAPATEIRA_500MM_1P_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "336",
+  "codigos": [
+   "336.772",
+   "336.773",
+   "336.774",
+   "336.775"
+  ],
+  "descricao": "Bancada de estudo Paris 90cm 1 porta 1 gaveta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Paris",
+  "categoria": "Complementos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/319-336/319-336_MOD_BANCADA_DE_ESTUDO_1P_1G_ALPES_E_PARIS.pdf"
+  ],
+  "origem": "319-336_MOD_BANCADA_DE_ESTUDO_1P_1G_ALPES_E_PARIS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Alpes/Paris)"
+ },
+ {
+  "codigo": "377",
+  "codigos": [
+   "377.280"
+  ],
+  "descricao": "GR Itália 2 portas de correr 4 gavetas internas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Roupeiros",
+  "categoria": "Roupeiros 237 MDF",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/377/377_GR_ITALIA_2P_CORRER_4G_INT.pdf"
+  ],
+  "origem": "377_GR_ITALIA_2P_CORRER_4G_INT.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Roupeiros)"
+ },
+ {
+  "codigo": "358",
+  "codigos": [
+   "358.275",
+   "358.276"
+  ],
+  "descricao": "GR Turim 8 portas 4 gavetas externas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Roupeiros",
+  "categoria": "Roupeiros 220 MDP",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/358/358_-_GR_TURIM_MÓDULOS.pdf"
+  ],
+  "origem": "358_-_GR_TURIM_MÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Roupeiros)"
+ },
+ {
+  "codigo": "383",
+  "codigos": [
+   "383.277",
+   "383.278"
+  ],
+  "descricao": "GR Turim 8 portas 4 gavetas externas (6 portas fechadas + 2 alumínio Fendi/vidro Reflecta Bronze)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Roupeiros",
+  "categoria": "Roupeiros 220 MDP",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/358/358_-_GR_TURIM_MÓDULOS.pdf"
+  ],
+  "origem": "358_-_GR_TURIM_MÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Roupeiros)"
+ },
+ {
+  "codigo": "384",
+  "codigos": [
+   "384.277",
+   "384.278"
+  ],
+  "descricao": "GR Turim 8 portas 4 gavetas externas (4 portas fechadas + 4 alumínio Fendi/vidro Reflecta Bronze)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Roupeiros",
+  "categoria": "Roupeiros 220 MDP",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/358/358_-_GR_TURIM_MÓDULOS.pdf"
+  ],
+  "origem": "358_-_GR_TURIM_MÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Roupeiros)"
+ },
+ {
+  "codigo": "359",
+  "codigos": [
+   "359.275",
+   "359.276"
+  ],
+  "descricao": "GR Capri 6 portas 2 gavetas externas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Roupeiros",
+  "categoria": "Roupeiros 220 MDP",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/359/359_-_GR_CAPRI_MÓDULOS.pdf"
+  ],
+  "origem": "359_-_GR_CAPRI_MÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Roupeiros)"
+ },
+ {
+  "codigo": "385",
+  "codigos": [
+   "385.277",
+   "385.278"
+  ],
+  "descricao": "GR Capri 6 portas 2 gavetas externas (4 portas fechadas + 2 alumínio Fendi/vidro Reflecta Bronze)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Roupeiros",
+  "categoria": "Roupeiros 220 MDP",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/359/359_-_GR_CAPRI_MÓDULOS.pdf"
+  ],
+  "origem": "359_-_GR_CAPRI_MÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Roupeiros)"
+ },
+ {
+  "codigo": "360",
+  "codigos": [
+   "360.275",
+   "360.276"
+  ],
+  "descricao": "GR Malta 4 portas 2 gavetas externas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Roupeiros",
+  "categoria": "Roupeiros 220 MDP",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/360/360_-_GR_MALTA_MÓDULOS.pdf"
+  ],
+  "origem": "360_-_GR_MALTA_MÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Roupeiros)"
+ },
+ {
+  "codigo": "386",
+  "codigos": [
+   "386.277",
+   "386.278"
+  ],
+  "descricao": "GR Malta 4 portas 2 gavetas externas (2 portas fechadas + 2 alumínio Fendi/vidro Reflecta Bronze)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Roupeiros",
+  "categoria": "Roupeiros 220 MDP",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/360/360_-_GR_MALTA_MÓDULOS.pdf"
+  ],
+  "origem": "360_-_GR_MALTA_MÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Roupeiros)"
+ },
+ {
+  "codigo": "300",
+  "codigos": [
+   "300.811",
+   "300.812"
+  ],
+  "descricao": "GR Gênova 6 portas 2 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Roupeiros",
+  "categoria": "Roupeiros 205 MDP",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/300/300_GR_GÊNOVA_6P_2G_INTERNAS_REV_000.pdf"
+  ],
+  "origem": "300_GR_GÊNOVA_6P_2G_INTERNAS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Roupeiros)"
+ },
+ {
+  "codigo": "301",
+  "codigos": [
+   "301.811",
+   "301.812"
+  ],
+  "descricao": "GR Gênova 4 portas 2 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Roupeiros",
+  "categoria": "Roupeiros 205 MDP",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/301/301_GR_GÊNOVA_4P_2G_INTERNAS_REV_000.pdf"
+  ],
+  "origem": "301_GR_GÊNOVA_4P_2G_INTERNAS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Roupeiros)"
+ },
+ {
+  "codigo": "ZUR 0450/326",
+  "codigos": [],
+  "descricao": "Balcão 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Zurique",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/ZUR 0450-326/0450_BALCÃO_2P_800MM_REV_000.pdf"
+  ],
+  "origem": "0450_BALCÃO_2P_800MM_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinha Zurique)"
+ },
+ {
+  "codigo": "ZUR 0451/326",
+  "codigos": [],
+  "descricao": "Balcão de pia 120cm 3 portas / 2 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Zurique",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/ZUR 0451-326/0451_BALCÃO_PIA_1200MM_3P_2G_A3_REV_000.pdf",
+   "midia/Luciane Móveis/Filial/ZUR 0451-326/0451_TAMPO_12mm_BALCÃO_PIA_A4.pdf"
+  ],
+  "origem": "0451_BALCÃO_PIA_1200MM_3P_2G_A3_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinha Zurique)\n0451_TAMPO_12mm_BALCÃO_PIA_A4.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinha Zurique)"
+ },
+ {
+  "codigo": "ZUR 0456/326",
+  "codigos": [],
+  "descricao": "Armário 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Zurique",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/ZUR 0456-326/0456_ARM_800MM_2P_REV_000.pdf"
+  ],
+  "origem": "0456_ARM_800MM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinha Zurique)"
+ },
+ {
+  "codigo": "ZUR 0452/326",
+  "codigos": [],
+  "descricao": "Armário basculante 80cm 1 porta basculante",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Zurique",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/ZUR 0452-326/0452_ARM_800MM_1P_BASCULANTE_REV_000.pdf"
+  ],
+  "origem": "0452_ARM_800MM_1P_BASCULANTE_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinha Zurique)"
+ },
+ {
+  "codigo": "ZUR 0453/326",
+  "codigos": [],
+  "descricao": "Armário 120cm 2 portas com nicho inferior",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Zurique",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/ZUR 0453-326/0453_ARM_1200MM_2P_REV_000.pdf"
+  ],
+  "origem": "0453_ARM_1200MM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinha Zurique)"
+ },
+ {
+  "codigo": "ZUR 0454/326",
+  "codigos": [],
+  "descricao": "Paneleiro prof. simples 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Zurique",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/ZUR 0454-326/0454_PANELEIRO_40CM_2P.pdf"
+  ],
+  "origem": "0454_PANELEIRO_40CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinha Zurique)"
+ },
+ {
+  "codigo": "ZUR 0455/326",
+  "codigos": [],
+  "descricao": "Torre 70cm 4 portas + 1 nicho micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinha Zurique",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/ZUR 0455-326/0455_TORRE_700MM_4P_1_MICROONDAS_A3_REV_000.pdf"
+  ],
+  "origem": "0455_TORRE_700MM_4P_1_MICROONDAS_A3_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinha Zurique)"
+ },
+ {
+  "codigo": "387",
+  "codigos": [
+   "387.791",
+   "387.792"
+  ],
+  "descricao": "GR Mônaco 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/387/387_MOD_380MM_1P.pdf"
+  ],
+  "origem": "387_MOD_380MM_1P.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "388",
+  "codigos": [
+   "388.791",
+   "388.792"
+  ],
+  "descricao": "GR Mônaco mesa de cabeceira alta (dir/esq)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/388/388_MOD_MESA_DE_CABECEIRA_ALTA_2P_1G.pdf"
+  ],
+  "origem": "388_MOD_MESA_DE_CABECEIRA_ALTA_2P_1G.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "389",
+  "codigos": [
+   "389.791",
+   "389.792"
+  ],
+  "descricao": "GR Mônaco 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/389/389_MOD_790MM_2P_2CAB.pdf"
+  ],
+  "origem": "389_MOD_790MM_2P_2CAB.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "390",
+  "codigos": [
+   "390.791",
+   "390.792"
+  ],
+  "descricao": "GR Mônaco 2 portas 4 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/390/390_MOD_900MM_2P_4G.pdf"
+  ],
+  "origem": "390_MOD_900MM_2P_4G.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "391",
+  "codigos": [
+   "391.791",
+   "391.792"
+  ],
+  "descricao": "GR Mônaco 3 portas 2 gavetas internas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/391/391_MOD_3P_2G_INTERNAS.pdf"
+  ],
+  "origem": "391_MOD_3P_2G_INTERNAS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "392",
+  "codigos": [
+   "392.791",
+   "392.792"
+  ],
+  "descricao": "GR Mônaco 3 portas 4 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/392/392_MOD_3P_4G.pdf"
+  ],
+  "origem": "392_MOD_3P_4G.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "393",
+  "codigos": [
+   "393.791",
+   "393.792"
+  ],
+  "descricao": "GR Mônaco 2 portas de correr 3 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/393/393_MOD_2P_CORRER_3G_INTERNAS.pdf"
+  ],
+  "origem": "393_MOD_2P_CORRER_3G_INTERNAS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "402",
+  "codigos": [
+   "402.793",
+   "402.794"
+  ],
+  "descricao": "GR Mônaco 2 portas de correr 3 gavetas c/ alumínio Gold e vidro Reflecta Bronze",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/393/393_MOD_2P_CORRER_3G_INTERNAS.pdf"
+  ],
+  "origem": "393_MOD_2P_CORRER_3G_INTERNAS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "407",
+  "codigos": [
+   "407.795"
+  ],
+  "descricao": "GR Mônaco 2 portas de correr de vidro 3 gavetas c/ alumínio Gold e vidro Reflecta Bronze",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/393/393_MOD_2P_CORRER_3G_INTERNAS.pdf"
+  ],
+  "origem": "393_MOD_2P_CORRER_3G_INTERNAS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "394",
+  "codigos": [
+   "394.791",
+   "394.792"
+  ],
+  "descricao": "GR Mônaco 4 portas 4 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/394/394_MOD_4P_4G.pdf"
+  ],
+  "origem": "394_MOD_4P_4G.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "395",
+  "codigos": [
+   "395.791",
+   "395.792"
+  ],
+  "descricao": "GR Mônaco canto diagonal",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "403",
+  "codigos": [
+   "403.795"
+  ],
+  "descricao": "GR Mônaco canto diagonal c/ alumínio Gold e vidro Reflecta Bronze",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "396",
+  "codigos": [
+   "396.791",
+   "396.792"
+  ],
+  "descricao": "GR Mônaco canto reto",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/396/396_MOD_CANTO_RETO_1P.pdf"
+  ],
+  "origem": "396_MOD_CANTO_RETO_1P.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "404",
+  "codigos": [
+   "404.795"
+  ],
+  "descricao": "GR Mônaco canto reto c/ alumínio Gold e vidro Reflecta Bronze",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/396/396_MOD_CANTO_RETO_1P.pdf"
+  ],
+  "origem": "396_MOD_CANTO_RETO_1P.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "405",
+  "codigos": [
+   "405.791",
+   "405.792"
+  ],
+  "descricao": "GR Mônaco canto diagonal closet 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/405-406/405_406_MOD_CANTO_CLOSET_2PT.pdf"
+  ],
+  "origem": "405_406_MOD_CANTO_CLOSET_2PT.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "406",
+  "codigos": [
+   "406.795"
+  ],
+  "descricao": "GR Mônaco canto diagonal closet 2 portas c/ alumínio Gold e vidro Reflecta Bronze",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Módulos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/405-406/405_406_MOD_CANTO_CLOSET_2PT.pdf"
+  ],
+  "origem": "405_406_MOD_CANTO_CLOSET_2PT.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "397",
+  "codigos": [
+   "397.791",
+   "397.792"
+  ],
+  "descricao": "Aéreo Mônaco solteiro 1 porta basculante 0,97",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Aéreos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/397/397_PONTE_1P_BASCULANTE_097.pdf"
+  ],
+  "origem": "397_PONTE_1P_BASCULANTE_097.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "398",
+  "codigos": [
+   "398.791",
+   "398.792"
+  ],
+  "descricao": "Aéreo Mônaco casal 2 portas basculantes 1,45",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Aéreos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/398-399/398_399_PONTE_2P_BASCULANTES_145_165.pdf"
+  ],
+  "origem": "398_399_PONTE_2P_BASCULANTES_145_165.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "399",
+  "codigos": [
+   "399.791",
+   "399.792"
+  ],
+  "descricao": "Aéreo Mônaco casal 2 portas basculantes 1,65",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Aéreos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/398-399/398_399_PONTE_2P_BASCULANTES_145_165.pdf"
+  ],
+  "origem": "398_399_PONTE_2P_BASCULANTES_145_165.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "400",
+  "codigos": [
+   "400.791",
+   "400.792"
+  ],
+  "descricao": "GR Sapateira Mônaco 50cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Complementos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/400/400_MOD_SAPATEIRA_500MM_1P.pdf"
+  ],
+  "origem": "400_MOD_SAPATEIRA_500MM_1P.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "401",
+  "codigos": [
+   "401.791",
+   "401.792"
+  ],
+  "descricao": "Bancada de estudo Mônaco 90cm 1 porta 1 gaveta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Modulado Mônaco",
+  "categoria": "Complementos",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/401/401_MOD_BANCADA_DE_ESTUDO_1P_1G.pdf"
+  ],
+  "origem": "401_MOD_BANCADA_DE_ESTUDO_1P_1G.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Modulado Mônaco)"
+ },
+ {
+  "codigo": "354",
+  "codigos": [
+   "354/221",
+   "354/260",
+   "354/282",
+   "354/283",
+   "354/284",
+   "354/285",
+   "354/286",
+   "354/287",
+   "354/288"
+  ],
+  "descricao": "Cozinha compacta 8 portas 2 gavetas 1821mm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinhas Compactas",
+  "categoria": "Cozinhas compactas",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/354/354_KIT_8P_2G_182CM.pdf"
+  ],
+  "origem": "354_KIT_8P_2G_182CM.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinhas Compactas)"
+ },
+ {
+  "codigo": "353",
+  "codigos": [
+   "353/221",
+   "353/260",
+   "353/282",
+   "353/283",
+   "353/284",
+   "353/285",
+   "353/286",
+   "353/287",
+   "353/288"
+  ],
+  "descricao": "Cozinha compacta 7 portas 2 gavetas 1654mm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinhas Compactas",
+  "categoria": "Cozinhas compactas",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/353/353_KIT_7P_2G_165CM.pdf"
+  ],
+  "origem": "353_KIT_7P_2G_165CM.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinhas Compactas)"
+ },
+ {
+  "codigo": "352",
+  "codigos": [
+   "352/221",
+   "352/260",
+   "352/282",
+   "352/283",
+   "352/284",
+   "352/285",
+   "352/286",
+   "352/287",
+   "352/288"
+  ],
+  "descricao": "Cozinha compacta 5 portas 2 gavetas 1307mm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinhas Compactas",
+  "categoria": "Cozinhas compactas",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/352/352_KIT_5P_2G_130CM.pdf"
+  ],
+  "origem": "352_KIT_5P_2G_130CM.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinhas Compactas)"
+ },
+ {
+  "codigo": "356",
+  "codigos": [
+   "356/221",
+   "356/260",
+   "356/282",
+   "356/283",
+   "356/284"
+  ],
+  "descricao": "Balcão 120cm 3 portas 2 gavetas (caixa Carvalho)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinhas Compactas",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/356/356_BALCAO_120CM_PIA_3P_2G_KITS.pdf"
+  ],
+  "origem": "356_BALCAO_120CM_PIA_3P_2G_KITS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinhas Compactas)"
+ },
+ {
+  "codigo": "382",
+  "codigos": [
+   "382/326",
+   "382/332"
+  ],
+  "descricao": "Balcão 120cm 3 portas 2 gavetas (caixa Cumaru, Mocca/Cinza Supremo)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinhas Compactas",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/356/356_BALCAO_120CM_PIA_3P_2G_KITS.pdf"
+  ],
+  "origem": "356_BALCAO_120CM_PIA_3P_2G_KITS.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinhas Compactas)"
+ },
+ {
+  "codigo": "381",
+  "codigos": [
+   "381/326",
+   "381/332"
+  ],
+  "descricao": "Cozinha Cairo 8 portas 1 gaveta 2214mm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinhas Compactas",
+  "categoria": "Cozinhas compactas",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/381/381_COZINHA_CAIRO_8P_1G.pdf"
+  ],
+  "origem": "381_COZINHA_CAIRO_8P_1G.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinhas Compactas)"
+ },
+ {
+  "codigo": "380",
+  "codigos": [
+   "380/326",
+   "380/332"
+  ],
+  "descricao": "Cozinha Geórgia 8 portas 2 gavetas 2002mm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinhas Compactas",
+  "categoria": "Cozinhas compactas",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/380/380_COZINHA_GEORGIA_8P_2G.pdf"
+  ],
+  "origem": "380_COZINHA_GEORGIA_8P_2G.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinhas Compactas)"
+ },
+ {
+  "codigo": "379",
+  "codigos": [
+   "379/326",
+   "379/332"
+  ],
+  "descricao": "Cozinha Milano 8 portas 2 gavetas 2002mm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cozinhas Compactas",
+  "categoria": "Cozinhas compactas",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/379/379_COZINHA_MILANO_8P_2G.pdf"
+  ],
+  "origem": "379_COZINHA_MILANO_8P_2G.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cozinhas Compactas)"
+ },
+ {
+  "codigo": "342",
+  "codigos": [
+   "342.670",
+   "342.672",
+   "342.673",
+   "342.674",
+   "342.772",
+   "342.773",
+   "342.774",
+   "342.775",
+   "342.275",
+   "342.276",
+   "342.780",
+   "342.781",
+   "342.791",
+   "342.792"
+  ],
+  "descricao": "Cômoda UNI 4 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cômodas UNI",
+  "categoria": "Cômodas",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/342/342_COMODA_UNI_4G_REV_000.pdf"
+  ],
+  "origem": "342_COMODA_UNI_4G_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cômodas UNI)"
+ },
+ {
+  "codigo": "343",
+  "codigos": [
+   "343.670",
+   "343.672",
+   "343.673",
+   "343.674",
+   "343.772",
+   "343.773",
+   "343.774",
+   "343.775",
+   "343.275",
+   "343.276",
+   "343.780",
+   "343.781",
+   "343.791",
+   "343.792"
+  ],
+  "descricao": "Cômoda UNI 1 porta 4 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cômodas UNI",
+  "categoria": "Cômodas",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/343/343_COMODA_UNI_1P_4G_REV_000.pdf"
+  ],
+  "origem": "343_COMODA_UNI_1P_4G_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cômodas UNI)"
+ },
+ {
+  "codigo": "344",
+  "codigos": [
+   "344.670",
+   "344.672",
+   "344.673",
+   "344.674",
+   "344.772",
+   "344.773",
+   "344.774",
+   "344.775",
+   "344.275",
+   "344.276",
+   "344.780",
+   "344.781",
+   "344.791",
+   "344.792"
+  ],
+  "descricao": "Cômoda UNI 2 portas 4 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Filial",
+  "linha": "Cômodas UNI",
+  "categoria": "Cômodas",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Filial/344/344_COMODA_UNI_2P_4G_REV_000.pdf"
+  ],
+  "origem": "344_COMODA_UNI_2P_4G_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 04/12/2026 (Luciane Móveis Filial, Cômodas UNI)"
+ },
+ {
+  "codigo": "ISI 0251/291",
+  "codigos": [],
+  "descricao": "Balcão 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0251-291/0251_BALCÃO_40CM_1P_ISIS.pdf"
+  ],
+  "origem": "0251_BALCÃO_40CM_1P_ISIS.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0267/291",
+  "codigos": [],
+  "descricao": "Balcão 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0267-0250/0267_0250_BALCÃO_60CM_E_80CM_2P_ISIS_REV000.pdf"
+  ],
+  "origem": "0267_0250_BALCÃO_60CM_E_80CM_2P_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0250/291",
+  "codigos": [],
+  "descricao": "Balcão 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0267-0250/0267_0250_BALCÃO_60CM_E_80CM_2P_ISIS_REV000.pdf"
+  ],
+  "origem": "0267_0250_BALCÃO_60CM_E_80CM_2P_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0253/291",
+  "codigos": [],
+  "descricao": "Balcão de pia 120cm 3 portas / 2 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0253-291/0253_BALCÃO_120CM_3P_2G_ISIS_REV000.pdf"
+  ],
+  "origem": "0253_BALCÃO_120CM_3P_2G_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0268/291",
+  "codigos": [],
+  "descricao": "Balcão de pia 120cm 3 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0268-291/0268_BALCÃO_120CM_3P_ISIS_REV000.pdf"
+  ],
+  "origem": "0268_BALCÃO_120CM_3P_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0252/291",
+  "codigos": [],
+  "descricao": "Balcão diagonal 74cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0252-291/0252_BALCÃO_DIAGONAL_74CM_1P_ISIS_REV000.pdf"
+  ],
+  "origem": "0252_BALCÃO_DIAGONAL_74CM_1P_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0272/290",
+  "codigos": [],
+  "descricao": "Bancada com tampo para ilha 120cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0272-290/0272_BANCADA_COM_TAMPO_P_ILHA_120CM_ISIS_REV_000.pdf"
+  ],
+  "origem": "0272_BANCADA_COM_TAMPO_P_ILHA_120CM_ISIS_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0269/291",
+  "codigos": [],
+  "descricao": "Armário basculante 60cm 1 porta basculante",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0269-0254/0269_0254_ARMARIO_BASCULANTE_60CM_E_80CM_1P_ISIS_REV000.pdf"
+  ],
+  "origem": "0269_0254_ARMARIO_BASCULANTE_60CM_E_80CM_1P_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0254/291",
+  "codigos": [],
+  "descricao": "Armário basculante 80cm 1 porta basculante",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0269-0254/0269_0254_ARMARIO_BASCULANTE_60CM_E_80CM_1P_ISIS_REV000.pdf"
+  ],
+  "origem": "0269_0254_ARMARIO_BASCULANTE_60CM_E_80CM_1P_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0255/291",
+  "codigos": [],
+  "descricao": "Armário 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0255-291/0255_ARMARIO_40CM_1P_ISIS_REV000.pdf"
+  ],
+  "origem": "0255_ARMARIO_40CM_1P_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0270/291",
+  "codigos": [],
+  "descricao": "Armário 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0270-291/0270_ARMARIO_60CM_2P_ISIS_REV000.pdf"
+  ],
+  "origem": "0270_ARMARIO_60CM_2P_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0271/221",
+  "codigos": [],
+  "descricao": "Nicho micro-ondas 60cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0271-221/0271_NICHO_MICROONDAS_ISIS_60CM.pdf"
+  ],
+  "origem": "0271_NICHO_MICROONDAS_ISIS_60CM.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0256/291",
+  "codigos": [],
+  "descricao": "Armário 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0256/0256291_0256844_ARMARIO_60CM_E_80CM_2P_ISIS_REV001.pdf"
+  ],
+  "origem": "0256291_0256844_ARMARIO_60CM_E_80CM_2P_ISIS_REV001.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0256/844",
+  "codigos": [],
+  "descricao": "Armário 80cm 2 portas com vidro canelado",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0256/0256291_0256844_ARMARIO_60CM_E_80CM_2P_ISIS_REV001.pdf"
+  ],
+  "origem": "0256291_0256844_ARMARIO_60CM_E_80CM_2P_ISIS_REV001.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0257/291",
+  "codigos": [],
+  "descricao": "Armário 120cm 3 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0257-0265/0257_0265_ARMÁRIO_120CM_3P_ISIS_REV000.pdf"
+  ],
+  "origem": "0257_0265_ARMÁRIO_120CM_3P_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0265/844",
+  "codigos": [],
+  "descricao": "Armário 120cm 3 portas (2 com vidro canelado)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0257-0265/0257_0265_ARMÁRIO_120CM_3P_ISIS_REV000.pdf"
+  ],
+  "origem": "0257_0265_ARMÁRIO_120CM_3P_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0259/291",
+  "codigos": [],
+  "descricao": "Armário 120cm 3 portas fechadas com nicho",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0259-0260/0259_0260_ARMÁRIO_120CM_3P_1_NICHO_ISIS_REV001.pdf"
+  ],
+  "origem": "0259_0260_ARMÁRIO_120CM_3P_1_NICHO_ISIS_REV001.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0260/844",
+  "codigos": [],
+  "descricao": "Armário 120cm 2 portas pequenas + 1 porta com vidro canelado",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0259-0260/0259_0260_ARMÁRIO_120CM_3P_1_NICHO_ISIS_REV001.pdf"
+  ],
+  "origem": "0259_0260_ARMÁRIO_120CM_3P_1_NICHO_ISIS_REV001.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0261/291",
+  "codigos": [],
+  "descricao": "Armário diagonal 74cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0261-291/0261_ARMÁRIO_DIAGONAL_ISIS_2P.pdf"
+  ],
+  "origem": "0261_ARMÁRIO_DIAGONAL_ISIS_2P.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0262/291",
+  "codigos": [],
+  "descricao": "Paneleiro prof. simples 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0262-291/0262_PANELEIRO_PROFUNDO_SIMPLES_40CM_2P_ISIS_REV000.pdf"
+  ],
+  "origem": "0262_PANELEIRO_PROFUNDO_SIMPLES_40CM_2P_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0263/291",
+  "codigos": [],
+  "descricao": "Torre 70cm 4 portas + 1 nicho micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0263-0266/0263_0266_TORRE_70CM_4P_1NICHO_ISIS_REV000.pdf",
+   "midia/Luciane Móveis/Matriz/ISI 0263-0266/MEDIDAS_NICHOS_MICROONDAS_ISIS_0263_0264.pdf"
+  ],
+  "origem": "0263_0266_TORRE_70CM_4P_1NICHO_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)\nMEDIDAS_NICHOS_MICROONDAS_ISIS_0263_0264.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0266/844",
+  "codigos": [],
+  "descricao": "Torre 70cm 4 portas + 1 nicho micro-ondas (2 portas superiores com vidro canelado)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0263-0266/0263_0266_TORRE_70CM_4P_1NICHO_ISIS_REV000.pdf",
+   "midia/Luciane Móveis/Matriz/ISI 0263-0266/MEDIDAS_NICHOS_MICROONDAS_ISIS_0263_0264.pdf"
+  ],
+  "origem": "0263_0266_TORRE_70CM_4P_1NICHO_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)\nMEDIDAS_NICHOS_MICROONDAS_ISIS_0263_0264.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "ISI 0264/291",
+  "codigos": [],
+  "descricao": "Torre 70cm 1 porta basculante + 2 portas inferiores + 2 nichos micro-ondas/forno",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Isis",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ISI 0264-291/0264_TORRE_70CM_1P_BASC_SUP_2P_INF_2NICHOS_ISIS_REV000.pdf",
+   "midia/Luciane Móveis/Matriz/ISI 0264-291/MEDIDAS_NICHOS_MICROONDAS_ISIS_0263_0264.pdf"
+  ],
+  "origem": "0264_TORRE_70CM_1P_BASC_SUP_2P_INF_2NICHOS_ISIS_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)\nMEDIDAS_NICHOS_MICROONDAS_ISIS_0263_0264.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Isis)"
+ },
+ {
+  "codigo": "SLI 0500",
+  "codigos": [
+   "SLI 0500/151",
+   "SLI 0500/231",
+   "SLI 0500/233",
+   "SLI 0500/276",
+   "SLI 0500/277"
+  ],
+  "descricao": "Balcão 20cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0500-0501/0500_0501_BALCAO_20CM_E_40CM_REV_000.pdf"
+  ],
+  "origem": "0500_0501_BALCAO_20CM_E_40CM_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0501",
+  "codigos": [
+   "SLI 0501/151",
+   "SLI 0501/231",
+   "SLI 0501/233",
+   "SLI 0501/276",
+   "SLI 0501/277"
+  ],
+  "descricao": "Balcão 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0500-0501/0500_0501_BALCAO_20CM_E_40CM_REV_000.pdf"
+  ],
+  "origem": "0500_0501_BALCAO_20CM_E_40CM_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0533",
+  "codigos": [
+   "SLI 0533/151",
+   "SLI 0533/231",
+   "SLI 0533/233",
+   "SLI 0533/276",
+   "SLI 0533/277"
+  ],
+  "descricao": "Balcão 40cm 2 gavetas 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "SLI 0502",
+  "codigos": [
+   "SLI 0502/151",
+   "SLI 0502/231",
+   "SLI 0502/233",
+   "SLI 0502/276",
+   "SLI 0502/277"
+  ],
+  "descricao": "Balcão 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0502-0503/0502_0503_BALCAO_60CM_E_80CM_2P_REV_000.pdf"
+  ],
+  "origem": "0502_0503_BALCAO_60CM_E_80CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0503",
+  "codigos": [
+   "SLI 0503/151",
+   "SLI 0503/231",
+   "SLI 0503/233",
+   "SLI 0503/276",
+   "SLI 0503/277"
+  ],
+  "descricao": "Balcão 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0502-0503/0502_0503_BALCAO_60CM_E_80CM_2P_REV_000.pdf"
+  ],
+  "origem": "0502_0503_BALCAO_60CM_E_80CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0504",
+  "codigos": [
+   "SLI 0504/151",
+   "SLI 0504/231",
+   "SLI 0504/233",
+   "SLI 0504/276",
+   "SLI 0504/277"
+  ],
+  "descricao": "Balcão 80cm misto 1 porta basculante + 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0504/0504_BALCAO_MISTO_80CM_1P_1G_A3_REV_000.pdf"
+  ],
+  "origem": "0504_BALCAO_MISTO_80CM_1P_1G_A3_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0505",
+  "codigos": [
+   "SLI 0505/151",
+   "SLI 0505/231",
+   "SLI 0505/233",
+   "SLI 0505/276",
+   "SLI 0505/277"
+  ],
+  "descricao": "Balcão de pia 120cm 2 portas + 2 gavetas + 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0505/0505_BALCAO_120CM_2P_3G_REV_000_A3.pdf"
+  ],
+  "origem": "0505_BALCAO_120CM_2P_3G_REV_000_A3.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0523",
+  "codigos": [
+   "SLI 0523/151",
+   "SLI 0523/231",
+   "SLI 0523/233",
+   "SLI 0523/276",
+   "SLI 0523/277"
+  ],
+  "descricao": "Balcão de pia 120cm 3 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0523/0523_BALCAO_120CM_3P_A3.pdf"
+  ],
+  "origem": "0523_BALCAO_120CM_3P_A3.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0506",
+  "codigos": [
+   "SLI 0506/151",
+   "SLI 0506/231",
+   "SLI 0506/233",
+   "SLI 0506/276",
+   "SLI 0506/277"
+  ],
+  "descricao": "Balcão canto reto 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0506/0506_BALCAO_CANTO_RETO_1P_REV_000.pdf"
+  ],
+  "origem": "0506_BALCAO_CANTO_RETO_1P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0507",
+  "codigos": [
+   "SLI 0507/151",
+   "SLI 0507/231",
+   "SLI 0507/233",
+   "SLI 0507/276",
+   "SLI 0507/277"
+  ],
+  "descricao": "Balcão diagonal 74cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0507/0507_BALCÃO_CANTO_45_1P_REV-000.pdf"
+  ],
+  "origem": "0507_BALCÃO_CANTO_45_1P_REV-000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0524",
+  "codigos": [
+   "SLI 0524/275"
+  ],
+  "descricao": "Bancada sem tampo para ilha 120cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0524/0524_0574_BANCADA_SEM_TAMPO_P_ILHA_120CM_SLIM_CLASSIC_REV002.pdf"
+  ],
+  "origem": "0524_0574_BANCADA_SEM_TAMPO_P_ILHA_120CM_SLIM_CLASSIC_REV002.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "NEW 0508",
+  "codigos": [
+   "NEW 0508/151",
+   "NEW 0508/231",
+   "NEW 0508/233",
+   "NEW 0508/276",
+   "NEW 0508/277"
+  ],
+  "descricao": "Nicho 20cm sem porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/NEW 0508-0509/0508_0509_NICHOS_20CM_E_40CM_REV_000.pdf"
+  ],
+  "origem": "0508_0509_NICHOS_20CM_E_40CM_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "NEW 0509",
+  "codigos": [
+   "NEW 0509/151",
+   "NEW 0509/231",
+   "NEW 0509/233",
+   "NEW 0509/276",
+   "NEW 0509/277"
+  ],
+  "descricao": "Nicho 40cm sem porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/NEW 0508-0509/0508_0509_NICHOS_20CM_E_40CM_REV_000.pdf"
+  ],
+  "origem": "0508_0509_NICHOS_20CM_E_40CM_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0510",
+  "codigos": [
+   "SLI 0510/151",
+   "SLI 0510/231",
+   "SLI 0510/233",
+   "SLI 0510/276",
+   "SLI 0510/277"
+  ],
+  "descricao": "Armário 20cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0510-0511/0510_0511_ARMARIO_20CM_E_40CM_1P_REV_000.pdf"
+  ],
+  "origem": "0510_0511_ARMARIO_20CM_E_40CM_1P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0511",
+  "codigos": [
+   "SLI 0511/151",
+   "SLI 0511/231",
+   "SLI 0511/233",
+   "SLI 0511/276",
+   "SLI 0511/277"
+  ],
+  "descricao": "Armário 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0510-0511/0510_0511_ARMARIO_20CM_E_40CM_1P_REV_000.pdf"
+  ],
+  "origem": "0510_0511_ARMARIO_20CM_E_40CM_1P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0512",
+  "codigos": [
+   "SLI 0512/151",
+   "SLI 0512/231",
+   "SLI 0512/233",
+   "SLI 0512/276",
+   "SLI 0512/277"
+  ],
+  "descricao": "Armário 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0512-0514/0512_0514_ARMARIO_60CM_E_80CM_2P_REV_000.pdf"
+  ],
+  "origem": "0512_0514_ARMARIO_60CM_E_80CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0513",
+  "codigos": [
+   "SLI 0513/151",
+   "SLI 0513/231",
+   "SLI 0513/233",
+   "SLI 0513/276",
+   "SLI 0513/277"
+  ],
+  "descricao": "Armário 80cm 2 portas (geladeira)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0513/0513_ARMARIO_GELADEIRA_80CM_2P_REV_000.pdf"
+  ],
+  "origem": "0513_ARMARIO_GELADEIRA_80CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0514",
+  "codigos": [
+   "SLI 0514/151",
+   "SLI 0514/231",
+   "SLI 0514/233",
+   "SLI 0514/276",
+   "SLI 0514/277"
+  ],
+  "descricao": "Armário 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0512-0514/0512_0514_ARMARIO_60CM_E_80CM_2P_REV_000.pdf"
+  ],
+  "origem": "0512_0514_ARMARIO_60CM_E_80CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0515",
+  "codigos": [
+   "SLI 0515/151",
+   "SLI 0515/231",
+   "SLI 0515/233",
+   "SLI 0515/276",
+   "SLI 0515/277"
+  ],
+  "descricao": "Nicho micro-ondas conjugado 60cm com armário 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0515/0515_NICHO_MICROONDAS_60CM_2P_REV_000.pdf"
+  ],
+  "origem": "0515_NICHO_MICROONDAS_60CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0516",
+  "codigos": [
+   "SLI 0516/151",
+   "SLI 0516/231",
+   "SLI 0516/233",
+   "SLI 0516/276",
+   "SLI 0516/277"
+  ],
+  "descricao": "Armário 120cm 3 portas fechadas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0516/0516_ARMARIO_120CM_3P_REV_000.pdf"
+  ],
+  "origem": "0516_ARMARIO_120CM_3P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0517",
+  "codigos": [
+   "SLI 0517/151",
+   "SLI 0517/231",
+   "SLI 0517/233",
+   "SLI 0517/276",
+   "SLI 0517/277"
+  ],
+  "descricao": "Armário canto reto 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0517/0517_ARMARIO_CANTO_RETO_2P_REV_000.pdf"
+  ],
+  "origem": "0517_ARMARIO_CANTO_RETO_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0518",
+  "codigos": [
+   "SLI 0518/151",
+   "SLI 0518/231",
+   "SLI 0518/233",
+   "SLI 0518/276",
+   "SLI 0518/277"
+  ],
+  "descricao": "Armário diagonal 74cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0518/0518_ARM_CANTO_DIAGONAL_45º_REV-000.pdf"
+  ],
+  "origem": "0518_ARM_CANTO_DIAGONAL_45º_REV-000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0519",
+  "codigos": [
+   "SLI 0519/151",
+   "SLI 0519/231",
+   "SLI 0519/233",
+   "SLI 0519/276",
+   "SLI 0519/277",
+   "SLI 0519/278",
+   "SLI 0519/279",
+   "SLI 0519/280",
+   "SLI 0519/281"
+  ],
+  "descricao": "Paneleiro profundo fechado 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0519/0519_PANELEIRO_SIMPLES_2P_400MM_rev_000.pdf"
+  ],
+  "origem": "0519_PANELEIRO_SIMPLES_2P_400MM_rev_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0520",
+  "codigos": [
+   "SLI 0520/151",
+   "SLI 0520/231",
+   "SLI 0520/233",
+   "SLI 0520/276",
+   "SLI 0520/277",
+   "SLI 0520/278",
+   "SLI 0520/279",
+   "SLI 0520/280",
+   "SLI 0520/281"
+  ],
+  "descricao": "Paneleiro duplo profundo fechado 70cm 4 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0520/0520_PANELEIRO_DUPLO_4P_700MM_rev_000.pdf"
+  ],
+  "origem": "0520_PANELEIRO_DUPLO_4P_700MM_rev_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0521",
+  "codigos": [
+   "SLI 0521/151",
+   "SLI 0521/231",
+   "SLI 0521/233",
+   "SLI 0521/276",
+   "SLI 0521/277",
+   "SLI 0521/278",
+   "SLI 0521/279",
+   "SLI 0521/280",
+   "SLI 0521/281"
+  ],
+  "descricao": "Torre 70cm 4 portas + 1 gaveta + 1 nicho micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0521/0521_TORRE_700MM_4P_1G_1_MICRO_A3_rev_000.pdf"
+  ],
+  "origem": "0521_TORRE_700MM_4P_1G_1_MICRO_A3_rev_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "SLI 0522",
+  "codigos": [
+   "SLI 0522/151",
+   "SLI 0522/231",
+   "SLI 0522/233",
+   "SLI 0522/276",
+   "SLI 0522/277",
+   "SLI 0522/278",
+   "SLI 0522/279",
+   "SLI 0522/280",
+   "SLI 0522/281"
+  ],
+  "descricao": "Torre 70cm 4 portas + 1 gaveta + 2 nichos micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Slim",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0522/0522_TORRE_700MM_4P_1G_2_MICRO_A3_rev_000.pdf"
+  ],
+  "origem": "0522_TORRE_700MM_4P_1G_2_MICRO_A3_rev_000.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim)"
+ },
+ {
+  "codigo": "DOR 5157",
+  "codigos": [
+   "DOR 5157/151",
+   "DOR 5157/221",
+   "DOR 5157/274"
+  ],
+  "descricao": "Balcão 70cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Dora",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOR 5157/5157_BALCÃO_DORA_70CM_2P.pdf"
+  ],
+  "origem": "5157_BALCÃO_DORA_70CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Dora)"
+ },
+ {
+  "codigo": "DOR 5155",
+  "codigos": [
+   "DOR 5155/151",
+   "DOR 5155/221",
+   "DOR 5155/274"
+  ],
+  "descricao": "Balcão de pia 120cm 3 portas / 2 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Dora",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOR 5155/5155_BALCÃO_DORA_120CM_3P_2G_A3.pdf"
+  ],
+  "origem": "5155_BALCÃO_DORA_120CM_3P_2G_A3.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Dora)"
+ },
+ {
+  "codigo": "DOR 5154",
+  "codigos": [
+   "DOR 5154/151",
+   "DOR 5154/221",
+   "DOR 5154/274"
+  ],
+  "descricao": "Armário basculante 70cm 1 porta basculante",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Dora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOR 5154/5154_ARMARIO_DORA_70CM_1P_BASC.pdf"
+  ],
+  "origem": "5154_ARMARIO_DORA_70CM_1P_BASC.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Dora)"
+ },
+ {
+  "codigo": "DOR 5161",
+  "codigos": [
+   "DOR 5161/151",
+   "DOR 5161/221",
+   "DOR 5161/274"
+  ],
+  "descricao": "Armário 70cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Dora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOR 5161/5161_ARMÁRIO_DORA_70CM_2P.pdf"
+  ],
+  "origem": "5161_ARMÁRIO_DORA_70CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Dora)"
+ },
+ {
+  "codigo": "DOR 5153",
+  "codigos": [
+   "DOR 5153/151",
+   "DOR 5153/221",
+   "DOR 5153/274"
+  ],
+  "descricao": "Armário 120cm 3 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Dora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOR 5153/5153_ARMÁRIO_DORA_1200MM_3P.pdf"
+  ],
+  "origem": "5153_ARMÁRIO_DORA_1200MM_3P.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Dora)"
+ },
+ {
+  "codigo": "DOR 5160",
+  "codigos": [
+   "DOR 5160/151",
+   "DOR 5160/221",
+   "DOR 5160/274",
+   "DOR 5160/289"
+  ],
+  "descricao": "Paneleiro simples 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Dora",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOR 5160/5160_PANELEIRO_SIMPLES_DORA_40CM_2P.pdf"
+  ],
+  "origem": "5160_PANELEIRO_SIMPLES_DORA_40CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Dora)"
+ },
+ {
+  "codigo": "DOR 5156",
+  "codigos": [
+   "DOR 5156/151",
+   "DOR 5156/221",
+   "DOR 5156/274",
+   "DOR 5156/289"
+  ],
+  "descricao": "Torre 70cm 4 portas + 1 nicho micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Dora",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOR 5156/5156_TORRE_DORA_70CM_4P_1_FORNO_A3.pdf"
+  ],
+  "origem": "5156_TORRE_DORA_70CM_4P_1_FORNO_A3.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Dora)"
+ },
+ {
+  "codigo": "DOR 5159",
+  "codigos": [
+   "DOR 5159/151",
+   "DOR 5159/221",
+   "DOR 5159/274",
+   "DOR 5159/289"
+  ],
+  "descricao": "Torre 70cm 3 portas + 2 nichos micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Dora",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOR 5159/5159_TORRE_DORA_70CM_3P_2_FORNOS_A3.pdf"
+  ],
+  "origem": "5159_TORRE_DORA_70CM_3P_2_FORNOS_A3.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Dora)"
+ }
+];

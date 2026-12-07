@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esquemas de montagens</title>
+<style>
+  body{font-family:system-ui,sans-serif;margin:0;color:#222;background:#f6f6f4}
+  header{background:#fff;border-bottom:1px solid #ddd;padding:16px 24px}
+  h1{margin:0 0 12px;font-size:22px}
+  input{padding:8px;border:1px solid #bbb;border-radius:6px;font-size:15px}
+  input{flex:1;min-width:200px}
+  main{padding:24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+  .card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:14px}
+  .cod{font-weight:600}
+  .meta{font-size:13px;color:#666;margin-top:4px}
+  .arq{border-top:1px solid #eee;padding:10px 0 0;margin-top:10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .arq span{flex:1 1 100%;font-size:13px;color:#555;word-break:break-all}
+  .arq img{max-width:100%;max-height:180px;flex:1 1 100%;object-fit:contain}
+  .btn{background:#1f5fa8;color:#fff;text-decoration:none;padding:7px 12px;border-radius:6px;font-size:14px}
+  .btn.sec{background:#fff;color:#1f5fa8;border:1px solid #1f5fa8}
+  .vazio{color:#8a2020;font-size:14px;margin:10px 0 0}
+  #nada{grid-column:1/-1;color:#666}
+  .trilha{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:15px;color:#555}
+  .voltar{padding:6px 12px;border:1px solid #bbb;border-radius:6px;background:#fff;cursor:pointer;font-size:14px}
+  .escolha{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap}
+  .grande{padding:22px 28px;min-width:220px;border:1px solid #1f5fa8;border-radius:10px;background:#fff;color:#1f5fa8;font-size:18px;font-weight:600;cursor:pointer}
+  .grande:hover{background:#1f5fa8;color:#fff}
+  #buscaBox{grid-column:1/-1;display:flex}
+</style>
+</head>
+<body>
+<header>
+  <h1>Biblioteca / Arquivos</h1>
+  <div class="trilha" id="trilha"></div>
+</header>
+<main id="tela"></main>
+<script src="data/produtos.js"></script>
+<script>
+const P = window.PRODUTOS || [];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const url = p => p.split("/").map(encodeURIComponent).join("/");
+const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const MODOS = {esq: "Esquemas de montagem", img: "Imagens"};
+const UNIDADES = ["Filial", "Matriz"];
+const sel = {fabrica: null, modo: null, linha: null, unidade: null};
+const passos = ["fabrica", "modo", "unidade", "linha"];
+
+function trilha() {
+  const partes = [sel.fabrica, sel.modo && MODOS[sel.modo], sel.unidade, sel.linha].filter(Boolean);
+  $("trilha").innerHTML = partes.length ? `<button class="voltar" id="voltar">← Voltar</button><span>${partes.map(esc).join(" › ")}</span>` : "";
+}
+
+function cartao(p) {
+  const nome = f => esc(f.split("/").pop());
+  const arqs = sel.modo === "esq"
+    ? p.esquemas.map(f => `<div class="arq"><span>${nome(f)}</span>
+        <a class="btn sec" href="${url(f)}" target="_blank" rel="noopener">Abrir esquema</a>
+        <a class="btn" href="${url(f)}" download>Baixar aqui</a></div>`)
+    : p.fotos.map(f => `<div class="arq"><img src="${url(f)}" alt="${nome(f)}">
+        <a class="btn" href="${url(f)}" download>Baixar aqui</a></div>`);
+  return `<div class="card">
+    <div class="cod">${esc(p.codigo)}</div>
+    <div>${esc(p.descricao)}</div>
+    <div class="meta">${esc(p.categoria)}</div>
+    ${(p.codigos || []).length ? `<div class="meta">Códigos: ${p.codigos.map(esc).join(" · ")}</div>` : ""}
+    ${arqs.join("") || `<p class="vazio">${sel.modo === "esq" ? "Sem esquema." : "Sem imagem."}</p>`}
+  </div>`;
+}
+
+function render() {
+  trilha();
+  const t = $("tela");
+  if (!sel.fabrica) {
+    const fabs = [...new Set(P.map(p => p.fabrica))].sort();
+    t.innerHTML = `<div class="escolha">${fabs.map(f => `<button class="grande" data-k="fabrica" data-v="${esc(f)}">${esc(f)}</button>`).join("")}</div>`;
+  } else if (!sel.modo) {
+    t.innerHTML = `<div class="escolha">${Object.entries(MODOS).map(([k, v]) => `<button class="grande" data-k="modo" data-v="${k}">${v}</button>`).join("")}</div>`;
+  } else if (!sel.unidade) {
+    t.innerHTML = `<div class="escolha">${UNIDADES.map(u => `<button class="grande" data-k="unidade" data-v="${u}">${u}</button>`).join("")}</div>`;
+  } else if (!sel.linha) {
+    const linhas = [...new Set(P.filter(p => p.fabrica === sel.fabrica && p.unidade === sel.unidade).map(p => p.linha))].sort();
+    t.innerHTML = linhas.length ? `<div class="escolha">${linhas.map(l =>
+      `<button class="grande" data-k="linha" data-v="${esc(l)}">${esc(l)}</button>`).join("")}</div>` : '<p id="nada">Nenhuma linha cadastrada ainda.</p>';
+  } else {
+    const q = norm(($("busca") || {}).value || "");
+    const lista = P.filter(p => p.fabrica === sel.fabrica && p.unidade === sel.unidade && p.linha === sel.linha &&
+      (!q || norm([p.codigo, p.descricao, ...(p.codigos || [])].join(" ")).includes(q)));
+    if (!$("busca")) t.innerHTML = '<div id="buscaBox"><input id="busca" placeholder="Buscar por código ou descrição"></div><div id="cards" style="display:contents"></div>';
+    $("cards").innerHTML = lista.map(cartao).join("") || '<p id="nada">Nenhum produto encontrado.</p>';
+  }
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest(".grande");
+  if (b) { sel[b.dataset.k] = b.dataset.v; render(); return; }
+  if (e.target.closest("#voltar")) {
+    const ultimo = [...passos].reverse().find(k => sel[k]);
+    sel[ultimo] = null;
+    render();
+  }
+});
+document.addEventListener("input", e => { if (e.target.id === "busca") render(); });
+render();
+
+// Quando aberto como página do Claude, os downloads passam pela capacidade "downloads".
+if (window.claude && claude.use) claude.use("downloads").then(dl => {
+  if (!dl) return;
+  document.addEventListener("click", async e => {
+    const a = e.target.closest("a[download]");
+    if (!a) return;
+    e.preventDefault();
+    try {
+      const blob = await (await fetch(a.getAttribute("href"))).blob();
+      await dl.save({filename: decodeURIComponent(a.getAttribute("href").split("/").pop()), data: blob});
+    } catch (err) { if (err && err.code !== "declined") console.warn("download:", err); }
+  });
+});
+</script>
+</body>
+</html>
