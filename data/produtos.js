@@ -3407,8 +3407,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Aura",
   "categoria": "Balcões",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3824/AUR_3824_BALCÃO_MISTO_1P_1G_80CM.pdf"
+  ],
+  "origem": "AUR_3824_BALCÃO_MISTO_1P_1G_80CM.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
  },
  {
   "codigo": "AUR 3804",
@@ -3712,9 +3714,9 @@ window.PRODUTOS = [
   "categoria": "Torres e Paneleiros",
   "fotos": [],
   "esquemas": [
-   "midia/Luciane Móveis/Matriz/AUR 3819/3819_TORRE_70CM_4P_1_FORNO.pdf"
+   "midia/Luciane Móveis/Matriz/AUR 3820/3820_TORRE_70CM_2P_2P_VIDRO_1_FORNO.pdf"
   ],
-  "origem": "3819_TORRE_70CM_4P_1_FORNO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura); esquema do modelo base AUR 3819 (mesma estrutura, muda só a porta superior)"
+  "origem": "3820_TORRE_70CM_2P_2P_VIDRO_1_FORNO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
  },
  {
   "codigo": "AUR 3821",
@@ -3728,8 +3730,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Aura",
   "categoria": "Torres e Paneleiros",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3821/3821_TORRE_70CM_2P_1G_2_FORNO.pdf"
+  ],
+  "origem": "3821_TORRE_70CM_2P_1G_2_FORNO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
  },
  {
   "codigo": "AUR 3822",
@@ -3743,7 +3747,9 @@ window.PRODUTOS = [
   "linha": "Cozinha Aura",
   "categoria": "Torres e Paneleiros",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3822/3822_TORRE_70CM_2P_VIDRO_1G_2_FORNO.pdf"
+  ],
+  "origem": "3822_TORRE_70CM_2P_VIDRO_1G_2_FORNO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
  }
 ];
