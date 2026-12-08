@@ -5047,8 +5047,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Linea",
   "categoria": "Balcões",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 722/730_BALCÃO_PIA_1200MM_3P_LINEA_REV001.pdf"
+  ],
+  "origem": "730_BALCÃO_PIA_1200MM_3P_LINEA_REV001.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea). O PDF usa o código 730; a tabela usa 722 para o mesmo móvel (balcão de pia 120cm 3 portas, 1200x870x515, Cozinha Linea); o código 730 não existe na tabela."
  },
  {
   "codigo": "LIN 703",
