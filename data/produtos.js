@@ -3022,5 +3022,303 @@ window.PRODUTOS = [
    "midia/Luciane Móveis/Matriz/VIT 0531-323/0531_CRISTALEIRA_VITRA_70CM_2P_2P_VIDRO_1G.pdf"
   ],
   "origem": "0531_CRISTALEIRA_VITRA_70CM_2P_2P_VIDRO_1G.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "DUN 5400",
+  "codigos": [
+   "DUN 5400/304",
+   "DUN 5400/01"
+  ],
+  "descricao": "Balcão 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5400/5400_-_BALCÃO_40CM_1P.pdf"
+  ],
+  "origem": "5400_-_BALCÃO_40CM_1P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 5411",
+  "codigos": [
+   "DUN 5411/304",
+   "DUN 5411/01"
+  ],
+  "descricao": "Balcão 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5411/5411_-_BALCÃO_60CM_2P.pdf"
+  ],
+  "origem": "5411_-_BALCÃO_60CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 5401",
+  "codigos": [
+   "DUN 5401/304",
+   "DUN 5401/01"
+  ],
+  "descricao": "Balcão 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5401/5401_-_BALCÃO_80CM_2P.pdf"
+  ],
+  "origem": "5401_-_BALCÃO_80CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 5402",
+  "codigos": [
+   "DUN 5402/304",
+   "DUN 5402/01"
+  ],
+  "descricao": "Balcão de pia 120cm 3 portas / 2 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5402/5402_-_BALCÃO_120CM_3P_2G.pdf"
+  ],
+  "origem": "5402_-_BALCÃO_120CM_3P_2G.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 5403",
+  "codigos": [
+   "DUN 5403/304",
+   "DUN 5403/01"
+  ],
+  "descricao": "Balcão canto diagonal 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5403/5403_-_BALCÃO_CANTO_DIAGONAL.pdf"
+  ],
+  "origem": "5403_-_BALCÃO_CANTO_DIAGONAL.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 3823",
+  "codigos": [
+   "DUN 3823/303"
+  ],
+  "descricao": "Bancada com tampo para ilha 144cm (1 lado reto)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "DUN 3806",
+  "codigos": [
+   "DUN 3806/303"
+  ],
+  "descricao": "Bancada com tampo para ilha 164cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "DUN 5404",
+  "codigos": [
+   "DUN 5404/303",
+   "DUN 5404/01"
+  ],
+  "descricao": "Armário 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5404/5404_-_ARM_40CM_1P.pdf"
+  ],
+  "origem": "5404_-_ARM_40CM_1P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 5412",
+  "codigos": [
+   "DUN 5412/303",
+   "DUN 5412/01"
+  ],
+  "descricao": "Armário geladeira 60cm 1 porta basculante",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5412/5412_-_ARM_GELADEIRA_60CM.pdf"
+  ],
+  "origem": "5412_-_ARM_GELADEIRA_60CM.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 5405",
+  "codigos": [
+   "DUN 5405/303",
+   "DUN 5405/01"
+  ],
+  "descricao": "Armário geladeira 80cm 1 porta basculante",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5405/5405_-_ARM_GELADEIRA_80CM.pdf"
+  ],
+  "origem": "5405_-_ARM_GELADEIRA_80CM.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 5406",
+  "codigos": [
+   "DUN 5406/303",
+   "DUN 5406/01"
+  ],
+  "descricao": "Armário 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5406/5406_-_ARM_80CM_2P.pdf"
+  ],
+  "origem": "5406_-_ARM_80CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 5407",
+  "codigos": [
+   "DUN 5407/303",
+   "DUN 5407/01",
+   "DUN 5407/305",
+   "DUN 5407/318"
+  ],
+  "descricao": "Armário 120cm 2 portas / nicho inferior (também com vidro canelado)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5407/5407_-_ARN_120CM_2P_NICHO_INFERIOR.pdf"
+  ],
+  "origem": "5407_-_ARN_120CM_2P_NICHO_INFERIOR.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 5414",
+  "codigos": [
+   "DUN 5414/303"
+  ],
+  "descricao": "Armário 120cm 2 portas usinadas / nicho inferior",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5407/5407_-_ARN_120CM_2P_NICHO_INFERIOR.pdf"
+  ],
+  "origem": "5407_-_ARN_120CM_2P_NICHO_INFERIOR.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna); esquema do modelo base DUN 5407 (mesma estrutura, muda só a porta)"
+ },
+ {
+  "codigo": "DUN 5408",
+  "codigos": [
+   "DUN 5408/303",
+   "DUN 5408/01"
+  ],
+  "descricao": "Armário canto diagonal 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5408/5408_-_ARM_CANTO_DIAGONAL.pdf"
+  ],
+  "origem": "5408_-_ARM_CANTO_DIAGONAL.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 3866",
+  "codigos": [
+   "DUN 3866/303"
+  ],
+  "descricao": "Nicho micro-ondas 60cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "DUN 5409",
+  "codigos": [
+   "DUN 5409/304",
+   "DUN 5409/01"
+  ],
+  "descricao": "Paneleiro profundo simples 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5409/5409_-_PANELEIRO_SIMPLES_40CM_2P.pdf"
+  ],
+  "origem": "5409_-_PANELEIRO_SIMPLES_40CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 5413",
+  "codigos": [
+   "DUN 5413/304",
+   "DUN 5413/01"
+  ],
+  "descricao": "Torre 70cm 4 portas + 1 gaveta + 1 nicho micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5413/5413_-_TORRE_4P_1G_1_MICRO.pdf"
+  ],
+  "origem": "5413_-_TORRE_4P_1G_1_MICRO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "DUN 5410",
+  "codigos": [
+   "DUN 5410/304",
+   "DUN 5410/01"
+  ],
+  "descricao": "Torre 70cm 3 portas + 1 gaveta + 2 nichos micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Duna",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 5410/5410_-_TORRE_70CM_3P_2_FORNOS.pdf"
+  ],
+  "origem": "5410_-_TORRE_70CM_3P_2_FORNOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
  }
 ];
