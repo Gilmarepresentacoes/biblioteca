@@ -4523,5 +4523,417 @@ window.PRODUTOS = [
    "midia/Luciane Móveis/Matriz/COR 5410-326/5410_-_TORRE_70CM_3P_2_FORNOS.pdf"
   ],
   "origem": "5410_-_TORRE_70CM_3P_2_FORNOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "DOM 3800",
+  "codigos": [
+   "DOM 3800/324"
+  ],
+  "descricao": "Balcão 20cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3800/AUR_3800_BALCÃO_1P_20CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3800_BALCÃO_1P_20CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3800, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3801",
+  "codigos": [
+   "DOM 3801/324"
+  ],
+  "descricao": "Balcão 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3801/AUR_3801_BALCÃO_1P_40CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3801_BALCÃO_1P_40CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3801, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3802",
+  "codigos": [
+   "DOM 3802/324"
+  ],
+  "descricao": "Balcão 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3802/AUR_3802_BALCÃO_2P_60CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3802_BALCÃO_2P_60CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3802, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3803",
+  "codigos": [
+   "DOM 3803/324"
+  ],
+  "descricao": "Balcão 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3803/AUR_3803_BALCÃO_2P_80CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3803_BALCÃO_2P_80CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3803, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3824",
+  "codigos": [
+   "DOM 3824/324"
+  ],
+  "descricao": "Balcão misto 80cm 1 porta + 1 gaveta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3824/AUR_3824_BALCÃO_MISTO_1P_1G_80CM.pdf"
+  ],
+  "origem": "AUR_3824_BALCÃO_MISTO_1P_1G_80CM.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3824, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3804",
+  "codigos": [
+   "DOM 3804/324"
+  ],
+  "descricao": "Balcão 120cm 3 portas + 2 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3804/AUR_3804_BALCÃO_120CMMÓDULOS_A3.pdf"
+  ],
+  "origem": "AUR_3804_BALCÃO_120CMMÓDULOS_A3.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3804, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3805",
+  "codigos": [
+   "DOM 3805/324"
+  ],
+  "descricao": "Balcão canto reto 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3805/AUR_3805_BALCÃO_CANTO_RETO_1PMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3805_BALCÃO_CANTO_RETO_1PMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3805, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3823",
+  "codigos": [
+   "DOM 3823/298"
+  ],
+  "descricao": "Bancada com tampo para ilha 144cm (1 lado reto)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3823/AUR_3823_BANCADA_PARA_ILHA_1_LADO_RETO_1440MM_MÓDULOS.pdf"
+  ],
+  "origem": "AUR_3823_BANCADA_PARA_ILHA_1_LADO_RETO_1440MM_MÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3823, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3806",
+  "codigos": [
+   "DOM 3806/298"
+  ],
+  "descricao": "Bancada com tampo para ilha 164cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3806/AUR_3806_BANCADA_PARA_ILHA_1640MMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3806_BANCADA_PARA_ILHA_1640MMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3806, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3807",
+  "codigos": [
+   "DOM 3807/298",
+   "DOM 3807/324"
+  ],
+  "descricao": "Armário geladeira 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3807/AUR_3807_ARM_GELADEIRA_2P_60CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3807_ARM_GELADEIRA_2P_60CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3807, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3808",
+  "codigos": [
+   "DOM 3808/298",
+   "DOM 3808/324"
+  ],
+  "descricao": "Armário geladeira 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3808/AUR_3808_ARM_GELADEIRA_2P_80CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3808_ARM_GELADEIRA_2P_80CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3808, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3809",
+  "codigos": [
+   "DOM 3809/298",
+   "DOM 3809/324"
+  ],
+  "descricao": "Armário 20cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3809/AUR_3809_ARM_1P_20CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3809_ARM_1P_20CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3809, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3810",
+  "codigos": [
+   "DOM 3810/298",
+   "DOM 3810/324"
+  ],
+  "descricao": "Armário 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3810/AUR_3810_ARM_1P_40CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3810_ARM_1P_40CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3810, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3811",
+  "codigos": [
+   "DOM 3811/298",
+   "DOM 3811/324"
+  ],
+  "descricao": "Armário 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3811/AUR_3811_ARM_2P_60CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3811_ARM_2P_60CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3811, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3812",
+  "codigos": [
+   "DOM 3812/298",
+   "DOM 3812/324"
+  ],
+  "descricao": "Armário 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3812/AUR_3812_ARM_2P_80CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3812_ARM_2P_80CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3812, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3830",
+  "codigos": [
+   "DOM 3830/325"
+  ],
+  "descricao": "Armário 80cm 2 portas alumínio gold com vidro Reflecta Bronze",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "DOM 3813",
+  "codigos": [
+   "DOM 3813/298",
+   "DOM 3813/324"
+  ],
+  "descricao": "Armário 120cm 3 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3813/AUR_3813_ARM_3P_120CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3813_ARM_3P_120CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3813, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3836",
+  "codigos": [
+   "DOM 3836/329",
+   "DOM 3836/327"
+  ],
+  "descricao": "Armário 120cm 1 porta fechada + 2 portas alumínio gold com vidro Reflecta Bronze",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "DOM 3831",
+  "codigos": [
+   "DOM 3831/325"
+  ],
+  "descricao": "Armário 120cm 3 portas alumínio gold com vidro Reflecta Bronze",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "DOM 3832",
+  "codigos": [
+   "DOM 3832/298",
+   "DOM 3832/324"
+  ],
+  "descricao": "Armário 120cm 3 portas com nicho inferior",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "DOM 3815",
+  "codigos": [
+   "DOM 3815/298",
+   "DOM 3815/324"
+  ],
+  "descricao": "Armário canto reto 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3815/AUR_3815_ARM_2P_CANTO_RETOMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3815_ARM_2P_CANTO_RETOMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3815, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3816",
+  "codigos": [
+   "DOM 3816/298"
+  ],
+  "descricao": "Nicho micro-ondas 60cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3816/AUR_3816_ARM_NICHO_60CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3816_ARM_NICHO_60CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3816, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3817",
+  "codigos": [
+   "DOM 3817/324"
+  ],
+  "descricao": "Paneleiro profundo simples 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3817/AUR_3817_PANELEIRO_2P_40CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3817_PANELEIRO_2P_40CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da AUR 3817, Cozinha Aura); uso na Domus indicado pelo usuário em 08/12/2026 (mesmos esquemas da Aura)"
+ },
+ {
+  "codigo": "DOM 3833",
+  "codigos": [
+   "DOM 3833/325"
+  ],
+  "descricao": "Paneleiro profundo simples 40cm 2 portas (superior alumínio gold com vidro Reflecta Bronze)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "DOM 3834",
+  "codigos": [
+   "DOM 3834/324"
+  ],
+  "descricao": "Torre 70cm 3 portas + 1 gavetão + 1 nicho micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "DOM 3835",
+  "codigos": [
+   "DOM 3835/324"
+  ],
+  "descricao": "Torre 70cm 2 portas + 1 gavetão + 2 nichos micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Domus",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
  }
 ];
