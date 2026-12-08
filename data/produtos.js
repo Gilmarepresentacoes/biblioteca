@@ -2642,5 +2642,381 @@ window.PRODUTOS = [
    "midia/Luciane Móveis/Matriz/DOR 5159/5159_TORRE_DORA_70CM_3P_2_FORNOS_A3.pdf"
   ],
   "origem": "5159_TORRE_DORA_70CM_3P_2_FORNOS_A3.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Dora)"
+ },
+ {
+  "codigo": "VIT 0500/322",
+  "codigos": [],
+  "descricao": "Balcão 20cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0500-0501/0500_0501_BALCAO_20CM_E_40CM_REV_000.pdf"
+  ],
+  "origem": "0500_0501_BALCAO_20CM_E_40CM_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0501/322",
+  "codigos": [],
+  "descricao": "Balcão 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0500-0501/0500_0501_BALCAO_20CM_E_40CM_REV_000.pdf"
+  ],
+  "origem": "0500_0501_BALCAO_20CM_E_40CM_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0533/322",
+  "codigos": [],
+  "descricao": "Balcão 40cm 2 gavetas 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "VIT 0502/322",
+  "codigos": [],
+  "descricao": "Balcão 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0502-0503/0502_0503_BALCAO_60CM_E_80CM_2P_REV_000.pdf"
+  ],
+  "origem": "0502_0503_BALCAO_60CM_E_80CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0503/322",
+  "codigos": [],
+  "descricao": "Balcão 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0502-0503/0502_0503_BALCAO_60CM_E_80CM_2P_REV_000.pdf"
+  ],
+  "origem": "0502_0503_BALCAO_60CM_E_80CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0504/322",
+  "codigos": [],
+  "descricao": "Balcão 80cm misto 1 porta basculante + 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0504-322/0504_BALCAO_MISTO_80CM_1P_1G_A3_REV_000.pdf"
+  ],
+  "origem": "0504_BALCAO_MISTO_80CM_1P_1G_A3_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0505/322",
+  "codigos": [],
+  "descricao": "Balcão de pia 120cm 2 portas + 2 gavetas + 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0505-322/0505_BALCAO_120CM_2P_3G_REV_000_A3.pdf"
+  ],
+  "origem": "0505_BALCAO_120CM_2P_3G_REV_000_A3.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0523/322",
+  "codigos": [],
+  "descricao": "Balcão de pia 120cm 3 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0523-322/0523_BALCAO_120CM_3P_A3.pdf"
+  ],
+  "origem": "0523_BALCAO_120CM_3P_A3.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0506/322",
+  "codigos": [],
+  "descricao": "Balcão canto reto 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0506-322/0506_BALCAO_CANTO_RETO_1P_REV_000.pdf"
+  ],
+  "origem": "0506_BALCAO_CANTO_RETO_1P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0507/322",
+  "codigos": [],
+  "descricao": "Balcão diagonal 74cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0507-322/0507_BALCÃO_CANTO_45_1P_REV-000.pdf"
+  ],
+  "origem": "0507_BALCÃO_CANTO_45_1P_REV-000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0524/275",
+  "codigos": [],
+  "descricao": "Bancada sem tampo para ilha 120cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0524-275/0524_0574_BANCADA_SEM_TAMPO_P_ILHA_120CM_SLIM_CLASSIC_REV002.pdf"
+  ],
+  "origem": "0524_0574_BANCADA_SEM_TAMPO_P_ILHA_120CM_SLIM_CLASSIC_REV002.pdf: arquivo oficial da fábrica enviado pela loja em 07/12/2026 (Luciane Móveis Matriz, Cozinha Slim); mesmo esquema serve à Vitra 0524 (versão mais recente que a enviada em 08/12/2026)"
+ },
+ {
+  "codigo": "NEW 0508/276",
+  "codigos": [],
+  "descricao": "Nicho 20cm sem porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/NEW 0508-0509/0508_0509_NICHOS_20CM_E_40CM_REV_000.pdf"
+  ],
+  "origem": "0508_0509_NICHOS_20CM_E_40CM_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "NEW 0509/276",
+  "codigos": [],
+  "descricao": "Nicho 40cm sem porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/NEW 0508-0509/0508_0509_NICHOS_20CM_E_40CM_REV_000.pdf"
+  ],
+  "origem": "0508_0509_NICHOS_20CM_E_40CM_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0510/322",
+  "codigos": [],
+  "descricao": "Armário 20cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0510-0511/0510_0511_ARMARIO_20CM_E_40CM_1P_REV_000.pdf"
+  ],
+  "origem": "0510_0511_ARMARIO_20CM_E_40CM_1P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0511/322",
+  "codigos": [],
+  "descricao": "Armário 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0510-0511/0510_0511_ARMARIO_20CM_E_40CM_1P_REV_000.pdf"
+  ],
+  "origem": "0510_0511_ARMARIO_20CM_E_40CM_1P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0512/322",
+  "codigos": [],
+  "descricao": "Armário 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0512-0514/0512_0514_ARMARIO_60CM_E_80CM_2P_REV_000.pdf"
+  ],
+  "origem": "0512_0514_ARMARIO_60CM_E_80CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0513/322",
+  "codigos": [],
+  "descricao": "Armário 80cm 2 portas (geladeira)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0513-322/0513_ARMARIO_GELADEIRA_80CM_2P_REV_000.pdf"
+  ],
+  "origem": "0513_ARMARIO_GELADEIRA_80CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0514/322",
+  "codigos": [],
+  "descricao": "Armário 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0512-0514/0512_0514_ARMARIO_60CM_E_80CM_2P_REV_000.pdf"
+  ],
+  "origem": "0512_0514_ARMARIO_60CM_E_80CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0515/322",
+  "codigos": [],
+  "descricao": "Nicho micro-ondas conjugado 60cm com armário 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0515-322/0515_NICHO_MICROONDAS_60CM_2P_REV_000.pdf"
+  ],
+  "origem": "0515_NICHO_MICROONDAS_60CM_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0528/322",
+  "codigos": [],
+  "descricao": "Armário 120cm 2 portas fechadas + nicho central",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0528-322/0528_ARM_VITRA_120CM_2P_NICHO_CENTRAL.pdf"
+  ],
+  "origem": "0528_ARM_VITRA_120CM_2P_NICHO_CENTRAL.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0517/322",
+  "codigos": [],
+  "descricao": "Armário canto reto 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0517-322/0517_ARMARIO_CANTO_RETO_2P_REV_000.pdf"
+  ],
+  "origem": "0517_ARMARIO_CANTO_RETO_2P_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0518/322",
+  "codigos": [],
+  "descricao": "Armário diagonal 74cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0518-322/0518_ARM_CANTO_DIAGONAL_45º_REV-000.pdf"
+  ],
+  "origem": "0518_ARM_CANTO_DIAGONAL_45º_REV-000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0519/322",
+  "codigos": [],
+  "descricao": "Paneleiro profundo fechado 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0519-322/0519_PANELEIRO_SIMPLES_2P_400MM_rev_000.pdf"
+  ],
+  "origem": "0519_PANELEIRO_SIMPLES_2P_400MM_rev_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0532/322",
+  "codigos": [],
+  "descricao": "Torre 70cm 2 portas fechadas + 2 gavetas + 1 nicho micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0529-0532/0529_0532_TORRE_VITRA_70CM_1_FORNO_2P_2G.pdf"
+  ],
+  "origem": "0529_0532_TORRE_VITRA_70CM_1_FORNO_2P_2G.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0529/323",
+  "codigos": [],
+  "descricao": "Torre 70cm 2 portas cristaleira + 2 gavetas + 1 nicho micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0529-0532/0529_0532_TORRE_VITRA_70CM_1_FORNO_2P_2G.pdf"
+  ],
+  "origem": "0529_0532_TORRE_VITRA_70CM_1_FORNO_2P_2G.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0530/322",
+  "codigos": [],
+  "descricao": "Torre 70cm 2 portas + 2 gavetas + 2 nichos micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0530-322/0530_TORRE_VITRA_70CM_2_FORNOS_2P_2G.pdf"
+  ],
+  "origem": "0530_TORRE_VITRA_70CM_2_FORNOS_2P_2G.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
+ },
+ {
+  "codigo": "VIT 0531/323",
+  "codigos": [],
+  "descricao": "Cristaleira 70cm 2 portas + 2 portas cristaleira + 1 gaveta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Vitra",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0531-323/0531_CRISTALEIRA_VITRA_70CM_2P_2P_VIDRO_1G.pdf"
+  ],
+  "origem": "0531_CRISTALEIRA_VITRA_70CM_2P_2P_VIDRO_1G.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
  }
 ];
