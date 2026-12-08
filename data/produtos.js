@@ -3753,5 +3753,173 @@ window.PRODUTOS = [
    "midia/Luciane Móveis/Matriz/AUR 3822/3822_TORRE_70CM_2P_VIDRO_1G_2_FORNO.pdf"
   ],
   "origem": "3822_TORRE_70CM_2P_VIDRO_1G_2_FORNO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "BRI 1402",
+  "codigos": [
+   "BRI 1402/199",
+   "BRI 1402/328"
+  ],
+  "descricao": "Balcão 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Brise",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/BRI 1402/1402_BALCÃO_800MM_2P.pdf"
+  ],
+  "origem": "1402_BALCÃO_800MM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Brise)"
+ },
+ {
+  "codigo": "BRI 1404",
+  "codigos": [
+   "BRI 1404/199",
+   "BRI 1404/328"
+  ],
+  "descricao": "Balcão de pia 120cm 3 portas / 2 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Brise",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/BRI 1404/1404_BALCÃO_1200MM_2P_3G.pdf"
+  ],
+  "origem": "1404_BALCÃO_1200MM_2P_3G.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Brise)"
+ },
+ {
+  "codigo": "BRI 1408",
+  "codigos": [
+   "BRI 1408/199",
+   "BRI 1408/328"
+  ],
+  "descricao": "Armário basculante 80cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Brise",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/BRI 1408/1408_ARM_1P_BASC_800MM.pdf"
+  ],
+  "origem": "1408_ARM_1P_BASC_800MM.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Brise)"
+ },
+ {
+  "codigo": "BRI 1409",
+  "codigos": [
+   "BRI 1409/199",
+   "BRI 1409/328"
+  ],
+  "descricao": "Armário 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Brise",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "BRI 1410",
+  "codigos": [
+   "BRI 1410/199",
+   "BRI 1410/328"
+  ],
+  "descricao": "Armário 120cm 1 porta fechada + 1 porta basculante com nicho superior",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Brise",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/BRI 1410-1411/1410_1411_ARM_1P_E_1P_BASC_MDF_OU_VIDRO_GARRAFEIRO.pdf"
+  ],
+  "origem": "1410_1411_ARM_1P_E_1P_BASC_MDF_OU_VIDRO_GARRAFEIRO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Brise)"
+ },
+ {
+  "codigo": "BRI 1411",
+  "codigos": [
+   "BRI 1411/707",
+   "BRI 1411/708"
+  ],
+  "descricao": "Armário 120cm 1 porta fechada + 1 porta basculante alumínio gold com vidro Reflecta Bronze, nicho superior",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Brise",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/BRI 1410-1411/1410_1411_ARM_1P_E_1P_BASC_MDF_OU_VIDRO_GARRAFEIRO.pdf"
+  ],
+  "origem": "1410_1411_ARM_1P_E_1P_BASC_MDF_OU_VIDRO_GARRAFEIRO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Brise)"
+ },
+ {
+  "codigo": "BRI 1415",
+  "codigos": [
+   "BRI 1415/199",
+   "BRI 1415/328"
+  ],
+  "descricao": "Paneleiro profundo simples 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Brise",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/BRI 1415-1426/1415_1426_TORRE_400MM_2P_FECHADA_E_VIDRO.pdf"
+  ],
+  "origem": "1415_1426_TORRE_400MM_2P_FECHADA_E_VIDRO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Brise)"
+ },
+ {
+  "codigo": "BRI 1426",
+  "codigos": [
+   "BRI 1426/707",
+   "BRI 1426/708"
+  ],
+  "descricao": "Paneleiro 40cm 1 porta fechada + 1 porta alumínio gold com vidro Reflecta Bronze",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Brise",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/BRI 1415-1426/1415_1426_TORRE_400MM_2P_FECHADA_E_VIDRO.pdf"
+  ],
+  "origem": "1415_1426_TORRE_400MM_2P_FECHADA_E_VIDRO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Brise)"
+ },
+ {
+  "codigo": "BRI 1416",
+  "codigos": [
+   "BRI 1416/199",
+   "BRI 1416/328"
+  ],
+  "descricao": "Torre 70cm 4 portas + 1 nicho micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Brise",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/BRI 1416/1416_TORRE_700MM_4P_1_NICHO.pdf"
+  ],
+  "origem": "1416_TORRE_700MM_4P_1_NICHO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Brise)"
+ },
+ {
+  "codigo": "BRI 1417",
+  "codigos": [
+   "BRI 1417/199",
+   "BRI 1417/328"
+  ],
+  "descricao": "Torre 70cm 3 portas + 2 nichos micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Brise",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/BRI 1417/1417_TORRE_700MM_2P_1P_BASC_2_NICHOS.pdf"
+  ],
+  "origem": "1417_TORRE_700MM_2P_1P_BASC_2_NICHOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Brise)"
  }
 ];
