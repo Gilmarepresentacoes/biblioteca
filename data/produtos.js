@@ -4337,8 +4337,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Cora",
   "categoria": "Balcões",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 3823-303/AUR_3823_BANCADA_PARA_ILHA_1_LADO_RETO_1440MM_MÓDULOS.pdf"
+  ],
+  "origem": "AUR_3823_BANCADA_PARA_ILHA_1_LADO_RETO_1440MM_MÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da DUN 3823, Cozinha Duna); uso na Cora autorizado pelo usuário em 08/12/2026"
  },
  {
   "codigo": "COR 3806/303",
@@ -4349,8 +4351,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Cora",
   "categoria": "Balcões",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 3806-303/AUR_3806_BANCADA_PARA_ILHA_1640MMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3806_BANCADA_PARA_ILHA_1640MMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da DUN 3806, Cozinha Duna); uso na Cora autorizado pelo usuário em 08/12/2026"
  },
  {
   "codigo": "COR 5404/303",
@@ -4473,8 +4477,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Cora",
   "categoria": "Armários",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 3866-303/3866_ARM_NICHO_60CMMÓDULOS.pdf"
+  ],
+  "origem": "3866_ARM_NICHO_60CMMÓDULOS.pdf: arquivo oficial da fábrica (mesmo PDF da DUN 3866, Cozinha Duna); uso na Cora autorizado pelo usuário em 08/12/2026"
  },
  {
   "codigo": "COR 5409/326",
@@ -4485,8 +4491,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Cora",
   "categoria": "Torres e Paneleiros",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5409-326/5409_-_PANELEIRO_SIMPLES_40CM_2P.pdf"
+  ],
+  "origem": "5409_-_PANELEIRO_SIMPLES_40CM_2P.pdf: arquivo oficial da fábrica (mesmo PDF da DUN 5409, Cozinha Duna); uso na Cora autorizado pelo usuário em 08/12/2026"
  },
  {
   "codigo": "COR 5413/326",
