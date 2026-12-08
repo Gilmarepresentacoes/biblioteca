@@ -3921,5 +3921,341 @@ window.PRODUTOS = [
    "midia/Luciane Móveis/Matriz/BRI 1417/1417_TORRE_700MM_2P_1P_BASC_2_NICHOS.pdf"
   ],
   "origem": "1417_TORRE_700MM_2P_1P_BASC_2_NICHOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Brise)"
+ },
+ {
+  "codigo": "ART 0626/277",
+  "codigos": [],
+  "descricao": "Balcão 20cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0615-0626/0615_0626_BALCAO_40CM_E_20CM_1P_ART_REV_000.pdf"
+  ],
+  "origem": "0615_0626_BALCAO_40CM_E_20CM_1P_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0615/277",
+  "codigos": [],
+  "descricao": "Balcão 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0615-0626/0615_0626_BALCAO_40CM_E_20CM_1P_ART_REV_000.pdf"
+  ],
+  "origem": "0615_0626_BALCAO_40CM_E_20CM_1P_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0600/277",
+  "codigos": [],
+  "descricao": "Balcão 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0600-0601/0600_0601_BALCÃO_60CM_E_80CM_2P_ART_REV000.pdf"
+  ],
+  "origem": "0600_0601_BALCÃO_60CM_E_80CM_2P_ART_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0601/277",
+  "codigos": [],
+  "descricao": "Balcão 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0600-0601/0600_0601_BALCÃO_60CM_E_80CM_2P_ART_REV000.pdf"
+  ],
+  "origem": "0600_0601_BALCÃO_60CM_E_80CM_2P_ART_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0602/277",
+  "codigos": [],
+  "descricao": "Balcão de pia 120cm 2 portas + 2 gavetas + 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0602-277/0602_BALCÃO_PIA_120CM_2P_3G_A3_ART_REV_000.pdf"
+  ],
+  "origem": "0602_BALCÃO_PIA_120CM_2P_3G_A3_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0630/277",
+  "codigos": [],
+  "descricao": "Balcão de pia 120cm 3 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0630-277/0630_BALCÃO_PIA_1200MM_3P_LINEA_REV_000.pdf"
+  ],
+  "origem": "0630_BALCÃO_PIA_1200MM_3P_LINEA_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0603/277",
+  "codigos": [],
+  "descricao": "Balcão canto reto 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0603-277/0603_BALCÃO_CANTO_RETO_ART_REV_000.pdf"
+  ],
+  "origem": "0603_BALCÃO_CANTO_RETO_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0631/219",
+  "codigos": [],
+  "descricao": "Bancada com tampo para ilha 120cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0631-219/0631_BANCADA_COM_TAMPO_P_ILHA_120CM_ART_REV_000.pdf"
+  ],
+  "origem": "0631_BANCADA_COM_TAMPO_P_ILHA_120CM_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0627/277",
+  "codigos": [],
+  "descricao": "Armário 20cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0627-0617/0627_0617_ARMÁRIO_20CM_40CM_1P_ART_REV_000.pdf"
+  ],
+  "origem": "0627_0617_ARMÁRIO_20CM_40CM_1P_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0617/277",
+  "codigos": [],
+  "descricao": "Armário 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0627-0617/0627_0617_ARMÁRIO_20CM_40CM_1P_ART_REV_000.pdf"
+  ],
+  "origem": "0627_0617_ARMÁRIO_20CM_40CM_1P_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0604/277",
+  "codigos": [],
+  "descricao": "Armário 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0604-0605/0604_0605_ARMARIO_60CM_E_80CM_2P_ART_REV_000.pdf"
+  ],
+  "origem": "0604_0605_ARMARIO_60CM_E_80CM_2P_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0605/277",
+  "codigos": [],
+  "descricao": "Armário 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0604-0605/0604_0605_ARMARIO_60CM_E_80CM_2P_ART_REV_000.pdf"
+  ],
+  "origem": "0604_0605_ARMARIO_60CM_E_80CM_2P_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0628/277",
+  "codigos": [],
+  "descricao": "Armário geladeira 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0606-0628/0606_0628_ARMÁRIO_GELADEIRA_2P_80CM_E_60CM_ART_REV_000.pdf"
+  ],
+  "origem": "0606_0628_ARMÁRIO_GELADEIRA_2P_80CM_E_60CM_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0606/277",
+  "codigos": [],
+  "descricao": "Armário geladeira 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0606-0628/0606_0628_ARMÁRIO_GELADEIRA_2P_80CM_E_60CM_ART_REV_000.pdf"
+  ],
+  "origem": "0606_0628_ARMÁRIO_GELADEIRA_2P_80CM_E_60CM_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0607/277",
+  "codigos": [],
+  "descricao": "Armário 120cm 3 portas fechadas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0607-277-880/0607277-880_ARMARIO_120CM_3P_ART_REV_000.pdf"
+  ],
+  "origem": "0607277-880_ARMARIO_120CM_3P_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ALU 0607/880",
+  "codigos": [],
+  "descricao": "Armário 120cm 1 porta fechada + 2 portas alumínio prata com vidro canelado",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0607-277-880/0607277-880_ARMARIO_120CM_3P_ART_REV_000.pdf"
+  ],
+  "origem": "0607277-880_ARMARIO_120CM_3P_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0609/277",
+  "codigos": [],
+  "descricao": "Armário canto reto 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0609-277/0609_ARMARIO_CANTO_RETO_2P_ART_REV_000.pdf"
+  ],
+  "origem": "0609_ARMARIO_CANTO_RETO_2P_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0629/277",
+  "codigos": [],
+  "descricao": "Armário 60cm 2 portas com nicho",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0629-277/0629_-_ARMARIO_60CM_2P_COM_NICHO_ART_REV_000.pdf"
+  ],
+  "origem": "0629_-_ARMARIO_60CM_2P_COM_NICHO_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0610/277",
+  "codigos": [],
+  "descricao": "Armário 80cm 2 portas com nicho",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0610-277/0610_NICHO_MICROONDAS_2P_800MM_E_NICHO_LATERAL_ART_REV_000.pdf"
+  ],
+  "origem": "0610_NICHO_MICROONDAS_2P_800MM_E_NICHO_LATERAL_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0611/277",
+  "codigos": [],
+  "descricao": "Paneleiro simples 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0611-277/0611_TORRE_2P_PROFUNDO_40CM_ART_REV-000.pdf"
+  ],
+  "origem": "0611_TORRE_2P_PROFUNDO_40CM_ART_REV-000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0612/277",
+  "codigos": [],
+  "descricao": "Torre 70cm 4 portas + 1 nicho micro-ondas/forno",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0612-277/0612_TORRE_4P_1_NICHO_MICROONDAS_700MM_A3_ART.pdf"
+  ],
+  "origem": "0612_TORRE_4P_1_NICHO_MICROONDAS_700MM_A3_ART.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0613/277",
+  "codigos": [],
+  "descricao": "Torre 70cm 4 portas + 2 nichos forno",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0613-277/0613_TORRE_4P_2_NICHOS_MICROONDAS_70CM_A3_ART.pdf"
+  ],
+  "origem": "0613_TORRE_4P_2_NICHOS_MICROONDAS_70CM_A3_ART.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ART 0614/277",
+  "codigos": [],
+  "descricao": "Torre 70cm 2 portas fechadas + 2 gavetas + 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0614-0621/0614_0621_TORRE_2P_3G_70CM_A3_ART_REV_000.pdf"
+  ],
+  "origem": "0614_0621_TORRE_2P_3G_70CM_A3_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "ALU 0621/880",
+  "codigos": [],
+  "descricao": "Torre 70cm 2 portas alumínio prata com vidro canelado + 2 gavetas + 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Art",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/ART 0614-0621/0614_0621_TORRE_2P_3G_70CM_A3_ART_REV_000.pdf"
+  ],
+  "origem": "0614_0621_TORRE_2P_3G_70CM_A3_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
  }
 ];
