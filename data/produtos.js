@@ -4257,5 +4257,263 @@ window.PRODUTOS = [
    "midia/Luciane Móveis/Matriz/ART 0614-0621/0614_0621_TORRE_2P_3G_70CM_A3_ART_REV_000.pdf"
   ],
   "origem": "0614_0621_TORRE_2P_3G_70CM_A3_ART_REV_000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Art)"
+ },
+ {
+  "codigo": "COR 5400/326",
+  "codigos": [],
+  "descricao": "Balcão 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5400-326/5400_-_BALCÃO_40CM_1P.pdf"
+  ],
+  "origem": "5400_-_BALCÃO_40CM_1P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5411/326",
+  "codigos": [],
+  "descricao": "Balcão 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5411-326/5411_-_BALCÃO_60CM_2P.pdf"
+  ],
+  "origem": "5411_-_BALCÃO_60CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5401/326",
+  "codigos": [],
+  "descricao": "Balcão 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5401-326/5401_-_BALCÃO_80CM_2P.pdf"
+  ],
+  "origem": "5401_-_BALCÃO_80CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5402/326",
+  "codigos": [],
+  "descricao": "Balcão de pia 120cm 3 portas / 2 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5402-326/5402_-_BALCÃO_120CM_3P_2G.pdf"
+  ],
+  "origem": "5402_-_BALCÃO_120CM_3P_2G.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5403/326",
+  "codigos": [],
+  "descricao": "Balcão canto diagonal 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5403-326/5403_-_BALCÃO_CANTO_DIAGONAL.pdf"
+  ],
+  "origem": "5403_-_BALCÃO_CANTO_DIAGONAL.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 3823/303",
+  "codigos": [],
+  "descricao": "Bancada com tampo para ilha 144cm (1 lado reto)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "COR 3806/303",
+  "codigos": [],
+  "descricao": "Bancada com tampo para ilha 164cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "COR 5404/303",
+  "codigos": [],
+  "descricao": "Armário 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5404-303/5404_-_ARM_40CM_1P.pdf"
+  ],
+  "origem": "5404_-_ARM_40CM_1P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5412/303",
+  "codigos": [],
+  "descricao": "Armário geladeira 60cm 1 porta basculante",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5412-303/5412_-_ARM_GELADEIRA_60CM.pdf"
+  ],
+  "origem": "5412_-_ARM_GELADEIRA_60CM.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5405/303",
+  "codigos": [],
+  "descricao": "Armário geladeira 80cm 1 porta basculante",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5405-303/5405_-_ARM_GELADEIRA_80CM.pdf"
+  ],
+  "origem": "5405_-_ARM_GELADEIRA_80CM.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5406/303",
+  "codigos": [],
+  "descricao": "Armário 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5406-303/5406_-_ARM_80CM_2P.pdf"
+  ],
+  "origem": "5406_-_ARM_80CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5407/303",
+  "codigos": [],
+  "descricao": "Armário 120cm 2 portas com nicho inferior",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5407-5414/5407_14_-_ARM_120CM_2P_NICHO_INFERIOR.pdf"
+  ],
+  "origem": "5407_14_-_ARM_120CM_2P_NICHO_INFERIOR.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5414/303",
+  "codigos": [],
+  "descricao": "Armário 120cm 2 portas usinadas com nicho inferior",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5407-5414/5407_14_-_ARM_120CM_2P_NICHO_INFERIOR.pdf"
+  ],
+  "origem": "5407_14_-_ARM_120CM_2P_NICHO_INFERIOR.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5407/305",
+  "codigos": [],
+  "descricao": "Armário 120cm 2 portas vidro canelado com nicho inferior",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5407-5414/5407_14_-_ARM_120CM_2P_NICHO_INFERIOR.pdf"
+  ],
+  "origem": "5407_14_-_ARM_120CM_2P_NICHO_INFERIOR.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5408/303",
+  "codigos": [],
+  "descricao": "Armário canto diagonal 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5408-303/5408_-_ARM_CANTO_DIAGONAL.pdf"
+  ],
+  "origem": "5408_-_ARM_CANTO_DIAGONAL.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 3866/303",
+  "codigos": [],
+  "descricao": "Nicho micro-ondas 60cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "COR 5409/326",
+  "codigos": [],
+  "descricao": "Paneleiro profundo simples 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "COR 5413/326",
+  "codigos": [],
+  "descricao": "Torre 70cm 4 portas + 1 gaveta + 1 nicho micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5413-326/5413_-_TORRE_4P_1G_1_MICRO.pdf"
+  ],
+  "origem": "5413_-_TORRE_4P_1G_1_MICRO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
+ },
+ {
+  "codigo": "COR 5410/326",
+  "codigos": [],
+  "descricao": "Torre 70cm 3 portas + 1 gaveta + 2 nichos micro-ondas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Cora",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/COR 5410-326/5410_-_TORRE_70CM_3P_2_FORNOS.pdf"
+  ],
+  "origem": "5410_-_TORRE_70CM_3P_2_FORNOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 para a Cozinha Cora (Luciane Móveis Matriz); o PDF é o mesmo da Cozinha Duna"
  }
 ];
