@@ -4781,8 +4781,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Domus",
   "categoria": "Armários",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3830/3830_ARMARIO_DOMUS_80CM_2P_VIDRO.pdf"
+  ],
+  "origem": "3830_ARMARIO_DOMUS_80CM_2P_VIDRO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Domus)"
  },
  {
   "codigo": "DOM 3813",
@@ -4813,8 +4815,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Domus",
   "categoria": "Armários",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3836/3836_ARMARIO_DOMUS_120CM_1P_2P_VIDRO.pdf"
+  ],
+  "origem": "3836_ARMARIO_DOMUS_120CM_1P_2P_VIDRO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Domus)"
  },
  {
   "codigo": "DOM 3831",
@@ -4827,8 +4831,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Domus",
   "categoria": "Armários",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3831/3831_ARMARIO_DOMUS_120CM_3P_VIDRO.pdf"
+  ],
+  "origem": "3831_ARMARIO_DOMUS_120CM_3P_VIDRO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Domus)"
  },
  {
   "codigo": "DOM 3832",
@@ -4842,8 +4848,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Domus",
   "categoria": "Armários",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3832/3832_ARM_DOMUS_120CM_3P_NICHO_INF.pdf"
+  ],
+  "origem": "3832_ARM_DOMUS_120CM_3P_NICHO_INF.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Domus)"
  },
  {
   "codigo": "DOM 3815",
@@ -4905,8 +4913,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Domus",
   "categoria": "Torres e Paneleiros",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3833/3833_PANELEIRO_DOMUS_40CM_1P_1P_VIDRO.pdf"
+  ],
+  "origem": "3833_PANELEIRO_DOMUS_40CM_1P_1P_VIDRO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Domus)"
  },
  {
   "codigo": "DOM 3834",
@@ -4919,8 +4929,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Domus",
   "categoria": "Torres e Paneleiros",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3834/3834_TORRE_DOMUS_3P_1G_1_FORNO.pdf"
+  ],
+  "origem": "3834_TORRE_DOMUS_3P_1G_1_FORNO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Domus)"
  },
  {
   "codigo": "DOM 3835",
@@ -4933,7 +4945,9 @@ window.PRODUTOS = [
   "linha": "Cozinha Domus",
   "categoria": "Torres e Paneleiros",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DOM 3835/3835_TORRE_DOMUS_2P_1G_2_FORNOS.pdf"
+  ],
+  "origem": "3835_TORRE_DOMUS_2P_1G_2_FORNOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Domus)"
  }
 ];
