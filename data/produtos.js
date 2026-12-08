@@ -3441,8 +3441,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Aura",
   "categoria": "Balcões",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3805/AUR_3805_BALCÃO_CANTO_RETO_1PMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3805_BALCÃO_CANTO_RETO_1PMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
  },
  {
   "codigo": "AUR 3823",
