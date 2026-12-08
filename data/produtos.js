@@ -2680,8 +2680,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Vitra",
   "categoria": "Balcões",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/VIT 0533-322/0533_BALCAO_40CM_3G.pdf"
+  ],
+  "origem": "0533_BALCAO_40CM_3G.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Vitra)"
  },
  {
   "codigo": "VIT 0502/322",
