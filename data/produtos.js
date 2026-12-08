@@ -3320,5 +3320,422 @@ window.PRODUTOS = [
    "midia/Luciane Móveis/Matriz/DUN 5410/5410_-_TORRE_70CM_3P_2_FORNOS.pdf"
   ],
   "origem": "5410_-_TORRE_70CM_3P_2_FORNOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Duna)"
+ },
+ {
+  "codigo": "AUR 3800",
+  "codigos": [
+   "AUR 3800/298",
+   "AUR 3800/299"
+  ],
+  "descricao": "Balcão 20cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3800/AUR_3800_BALCÃO_1P_20CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3800_BALCÃO_1P_20CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3801",
+  "codigos": [
+   "AUR 3801/298",
+   "AUR 3801/299"
+  ],
+  "descricao": "Balcão 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3801/AUR_3801_BALCÃO_1P_40CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3801_BALCÃO_1P_40CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3802",
+  "codigos": [
+   "AUR 3802/298",
+   "AUR 3802/299"
+  ],
+  "descricao": "Balcão 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3802/AUR_3802_BALCÃO_2P_60CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3802_BALCÃO_2P_60CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3803",
+  "codigos": [
+   "AUR 3803/298",
+   "AUR 3803/299"
+  ],
+  "descricao": "Balcão 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3803/AUR_3803_BALCÃO_2P_80CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3803_BALCÃO_2P_80CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3824",
+  "codigos": [
+   "AUR 3824/298",
+   "AUR 3824/299"
+  ],
+  "descricao": "Balcão misto 80cm 1 porta + 1 gaveta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "AUR 3804",
+  "codigos": [
+   "AUR 3804/298",
+   "AUR 3804/299"
+  ],
+  "descricao": "Balcão 120cm 3 portas + 2 gavetas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3804/AUR_3804_BALCÃO_120CMMÓDULOS_A3.pdf"
+  ],
+  "origem": "AUR_3804_BALCÃO_120CMMÓDULOS_A3.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3805",
+  "codigos": [
+   "AUR 3805/298",
+   "AUR 3805/299"
+  ],
+  "descricao": "Balcão canto reto 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "AUR 3823",
+  "codigos": [
+   "AUR 3823/298"
+  ],
+  "descricao": "Bancada com tampo para ilha 144cm (1 lado reto)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "AUR 3806",
+  "codigos": [
+   "AUR 3806/298"
+  ],
+  "descricao": "Bancada com tampo para ilha 164cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3806/AUR_3806_BANCADA_PARA_ILHA_1640MMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3806_BANCADA_PARA_ILHA_1640MMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3807",
+  "codigos": [
+   "AUR 3807/300"
+  ],
+  "descricao": "Armário geladeira 60cm 2 portas PET",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3807/AUR_3807_ARM_GELADEIRA_2P_60CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3807_ARM_GELADEIRA_2P_60CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3808",
+  "codigos": [
+   "AUR 3808/300"
+  ],
+  "descricao": "Armário geladeira 80cm 2 portas PET",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3808/AUR_3808_ARM_GELADEIRA_2P_80CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3808_ARM_GELADEIRA_2P_80CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3809",
+  "codigos": [
+   "AUR 3809/300"
+  ],
+  "descricao": "Armário 20cm 1 porta PET",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3809/AUR_3809_ARM_1P_20CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3809_ARM_1P_20CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3810",
+  "codigos": [
+   "AUR 3810/300"
+  ],
+  "descricao": "Armário 40cm 1 porta PET",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3810/AUR_3810_ARM_1P_40CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3810_ARM_1P_40CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3811",
+  "codigos": [
+   "AUR 3811/300"
+  ],
+  "descricao": "Armário 60cm 2 portas PET",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3811/AUR_3811_ARM_2P_60CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3811_ARM_2P_60CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3812",
+  "codigos": [
+   "AUR 3812/300"
+  ],
+  "descricao": "Armário 80cm 2 portas PET",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3812/AUR_3812_ARM_2P_80CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3812_ARM_2P_80CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3813",
+  "codigos": [
+   "AUR 3813/300"
+  ],
+  "descricao": "Armário 120cm 3 portas PET",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3813/AUR_3813_ARM_3P_120CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3813_ARM_3P_120CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3814",
+  "codigos": [
+   "AUR 3814/300"
+  ],
+  "descricao": "Armário 120cm 2 portas PET + nicho lateral",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3814/AUR_3814_ARM_2P_120CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3814_ARM_2P_120CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3815",
+  "codigos": [
+   "AUR 3815/300"
+  ],
+  "descricao": "Armário canto reto 2 portas PET",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3815/AUR_3815_ARM_2P_CANTO_RETOMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3815_ARM_2P_CANTO_RETOMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3816",
+  "codigos": [
+   "AUR 3816/298"
+  ],
+  "descricao": "Nicho micro-ondas 60cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3816/AUR_3816_ARM_NICHO_60CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3816_ARM_NICHO_60CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3817",
+  "codigos": [
+   "AUR 3817/298",
+   "AUR 3817/299"
+  ],
+  "descricao": "Paneleiro profundo simples 40cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3817/AUR_3817_PANELEIRO_2P_40CMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3817_PANELEIRO_2P_40CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3825",
+  "codigos": [
+   "AUR 3825/298",
+   "AUR 3825/299"
+  ],
+  "descricao": "Paneleiro duplo profundo 70cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "AUR 3818",
+  "codigos": [
+   "AUR 3818/306"
+  ],
+  "descricao": "Cristaleira profunda 70cm 2 portas de vidro",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3818/3818_CRISTALEIRA_70CM_2P.pdf"
+  ],
+  "origem": "3818_CRISTALEIRA_70CM_2P.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3819",
+  "codigos": [
+   "AUR 3819/312",
+   "AUR 3819/313"
+  ],
+  "descricao": "Torre 70cm 4 portas + 1 nicho micro-ondas (portas superiores PET)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3819/3819_TORRE_70CM_4P_1_FORNO.pdf"
+  ],
+  "origem": "3819_TORRE_70CM_4P_1_FORNO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura)"
+ },
+ {
+  "codigo": "AUR 3820",
+  "codigos": [
+   "AUR 3820/301",
+   "AUR 3820/302"
+  ],
+  "descricao": "Torre 70cm 4 portas + 1 nicho micro-ondas (portas superiores de vidro)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3819/3819_TORRE_70CM_4P_1_FORNO.pdf"
+  ],
+  "origem": "3819_TORRE_70CM_4P_1_FORNO.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Aura); esquema do modelo base AUR 3819 (mesma estrutura, muda só a porta superior)"
+ },
+ {
+  "codigo": "AUR 3821",
+  "codigos": [
+   "AUR 3821/312",
+   "AUR 3821/313"
+  ],
+  "descricao": "Torre 70cm 2 portas + 1 gavetão + 2 nichos micro-ondas (portas superiores PET)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "AUR 3822",
+  "codigos": [
+   "AUR 3822/301",
+   "AUR 3822/302"
+  ],
+  "descricao": "Torre 70cm 2 portas + 1 gavetão + 2 nichos micro-ondas (portas superiores de vidro)",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Aura",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
  }
 ];
