@@ -4949,5 +4949,448 @@ window.PRODUTOS = [
    "midia/Luciane Móveis/Matriz/DOM 3835/3835_TORRE_DOMUS_2P_1G_2_FORNOS.pdf"
   ],
   "origem": "3835_TORRE_DOMUS_2P_1G_2_FORNOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Domus)"
+ },
+ {
+  "codigo": "LIN 726",
+  "codigos": [
+   "LIN 726/221",
+   "LIN 726/222"
+  ],
+  "descricao": "Balcão 20cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 715-726/715_726_BALCAO_40CM_E_20CM_1P_LINEA_REV001.pdf"
+  ],
+  "origem": "715_726_BALCAO_40CM_E_20CM_1P_LINEA_REV001.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 715",
+  "codigos": [
+   "LIN 715/221",
+   "LIN 715/222"
+  ],
+  "descricao": "Balcão 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 715-726/715_726_BALCAO_40CM_E_20CM_1P_LINEA_REV001.pdf"
+  ],
+  "origem": "715_726_BALCAO_40CM_E_20CM_1P_LINEA_REV001.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 700",
+  "codigos": [
+   "LIN 700/221",
+   "LIN 700/222"
+  ],
+  "descricao": "Balcão 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 700-701/700-750_701-751_BALCÃO_600-800MM_2P_PREMIUM_REV006.pdf"
+  ],
+  "origem": "700-750_701-751_BALCÃO_600-800MM_2P_PREMIUM_REV006.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 701",
+  "codigos": [
+   "LIN 701/221",
+   "LIN 701/222"
+  ],
+  "descricao": "Balcão 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 700-701/700-750_701-751_BALCÃO_600-800MM_2P_PREMIUM_REV006.pdf"
+  ],
+  "origem": "700-750_701-751_BALCÃO_600-800MM_2P_PREMIUM_REV006.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 702",
+  "codigos": [
+   "LIN 702/221",
+   "LIN 702/222"
+  ],
+  "descricao": "Balcão de pia 120cm 2 portas + 2 gavetas + 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 702/702-752_BALCÃO_PIA_1200MM_2P_3G_A3_PREMIUM_REV005.pdf"
+  ],
+  "origem": "702-752_BALCÃO_PIA_1200MM_2P_3G_A3_PREMIUM_REV005.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 722",
+  "codigos": [
+   "LIN 722/221",
+   "LIN 722/222"
+  ],
+  "descricao": "Balcão de pia 120cm 3 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [],
+  "origem": ""
+ },
+ {
+  "codigo": "LIN 703",
+  "codigos": [
+   "LIN 703/221",
+   "LIN 703/222"
+  ],
+  "descricao": "Balcão canto reto 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 703/703-753_BALCÃO_CANTO_RETO_PREMIUM_REV005.pdf"
+  ],
+  "origem": "703-753_BALCÃO_CANTO_RETO_PREMIUM_REV005.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 723",
+  "codigos": [
+   "LIN 723/219"
+  ],
+  "descricao": "Bancada com tampo para ilha 120cm",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Balcões",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 723/723_BANCADA_COM_TAMPO_P_ILHA_120CM_LÍNEA_REV001.pdf"
+  ],
+  "origem": "723_BANCADA_COM_TAMPO_P_ILHA_120CM_LÍNEA_REV001.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 727",
+  "codigos": [
+   "LIN 727/221",
+   "LIN 727/222"
+  ],
+  "descricao": "Armário 20cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 727-717/727_717_ARMÁRIO_20CM_40CM_1P_LINEA_REV000.pdf"
+  ],
+  "origem": "727_717_ARMÁRIO_20CM_40CM_1P_LINEA_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 717",
+  "codigos": [
+   "LIN 717/221",
+   "LIN 717/222"
+  ],
+  "descricao": "Armário 40cm 1 porta",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 727-717/727_717_ARMÁRIO_20CM_40CM_1P_LINEA_REV000.pdf"
+  ],
+  "origem": "727_717_ARMÁRIO_20CM_40CM_1P_LINEA_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 704",
+  "codigos": [
+   "LIN 704/221",
+   "LIN 704/222"
+  ],
+  "descricao": "Armário 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 704-705/704-754_705-755_ARMÁRIO_2P_600-800MM_PREMIUM_REV003.pdf"
+  ],
+  "origem": "704-754_705-755_ARMÁRIO_2P_600-800MM_PREMIUM_REV003.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 705",
+  "codigos": [
+   "LIN 705/221",
+   "LIN 705/222"
+  ],
+  "descricao": "Armário 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 704-705/704-754_705-755_ARMÁRIO_2P_600-800MM_PREMIUM_REV003.pdf"
+  ],
+  "origem": "704-754_705-755_ARMÁRIO_2P_600-800MM_PREMIUM_REV003.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 728",
+  "codigos": [
+   "LIN 728/221",
+   "LIN 728/222"
+  ],
+  "descricao": "Armário geladeira 60cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 728/728_ARMÁRIO_GELADEIRA_2P_600MM_LINEA_REV000.pdf"
+  ],
+  "origem": "728_ARMÁRIO_GELADEIRA_2P_600MM_LINEA_REV000.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 706",
+  "codigos": [
+   "LIN 706/221",
+   "LIN 706/222"
+  ],
+  "descricao": "Armário geladeira 80cm 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 706/706-756_ARMÁRIO_GELADEIRA_2P_800MM_PREMIUM_REV003.pdf"
+  ],
+  "origem": "706-756_ARMÁRIO_GELADEIRA_2P_800MM_PREMIUM_REV003.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 707",
+  "codigos": [
+   "LIN 707/221",
+   "LIN 707/222"
+  ],
+  "descricao": "Armário 120cm 3 portas fechadas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 707-757-758/707_757_758_ARMÁRIO_3P_1200MM_PREMIUM_REV004.pdf"
+  ],
+  "origem": "707_757_758_ARMÁRIO_3P_1200MM_PREMIUM_REV004.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "INO 707",
+  "codigos": [
+   "INO 707/834",
+   "INO 707/835"
+  ],
+  "descricao": "Armário 120cm 1 porta fechada + 2 portas alumínio inox com vidro Reflecta Bronze",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 707-757-758/707_757_758_ARMÁRIO_3P_1200MM_PREMIUM_REV004.pdf"
+  ],
+  "origem": "707_757_758_ARMÁRIO_3P_1200MM_PREMIUM_REV004.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "INO 725",
+  "codigos": [
+   "INO 725/846",
+   "INO 725/847"
+  ],
+  "descricao": "Armário 120cm 1 porta fechada + 2 portas alumínio inox com vidro canelado",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 707-757-758/707_757_758_ARMÁRIO_3P_1200MM_PREMIUM_REV004.pdf"
+  ],
+  "origem": "707_757_758_ARMÁRIO_3P_1200MM_PREMIUM_REV004.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea); esquema do modelo base INO 707 (mesma estrutura, muda só o vidro da porta)"
+ },
+ {
+  "codigo": "LIN 709",
+  "codigos": [
+   "LIN 709/221",
+   "LIN 709/222"
+  ],
+  "descricao": "Armário canto reto 2 portas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 709/709_759_ARM_CANTO_RETO_2P_PREMIUM_REV004.pdf"
+  ],
+  "origem": "709_759_ARM_CANTO_RETO_2P_PREMIUM_REV004.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 729",
+  "codigos": [
+   "LIN 729/221",
+   "LIN 729/222"
+  ],
+  "descricao": "Armário 60cm 2 portas com nicho",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 729/729_ARMARIO_60CM_2P_COM_NICHO_LINEA_REV004.pdf"
+  ],
+  "origem": "729_ARMARIO_60CM_2P_COM_NICHO_LINEA_REV004.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 710",
+  "codigos": [
+   "LIN 710/221",
+   "LIN 710/222"
+  ],
+  "descricao": "Armário 80cm 2 portas com nicho",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Armários",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 710/710_760_NICHO_MICROONDAS_2P_800MM_E_NICHO_LATERAL_PREMIUM_REV004.pdf"
+  ],
+  "origem": "710_760_NICHO_MICROONDAS_2P_800MM_E_NICHO_LATERAL_PREMIUM_REV004.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 711",
+  "codigos": [
+   "LIN 711/221",
+   "LIN 711/222",
+   "LIN 711/309"
+  ],
+  "descricao": "Paneleiro simples 40cm 2 portas fechadas",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 711/711_761_TORRE_2P_PROFUNDO_400MM_PREMIUM_REV004_1.pdf"
+  ],
+  "origem": "711_761_TORRE_2P_PROFUNDO_400MM_PREMIUM_REV004_1.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 712",
+  "codigos": [
+   "LIN 712/221",
+   "LIN 712/222",
+   "LIN 712/309"
+  ],
+  "descricao": "Torre 70cm 4 portas + 1 nicho forno",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 712/712_762_TORRE_4P_1_NICHO_MICROONDAS_700MM_A3_PREMIUM_REV004.pdf"
+  ],
+  "origem": "712_762_TORRE_4P_1_NICHO_MICROONDAS_700MM_A3_PREMIUM_REV004.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 713",
+  "codigos": [
+   "LIN 713/221",
+   "LIN 713/222",
+   "LIN 713/309"
+  ],
+  "descricao": "Torre 70cm 4 portas + 2 nichos forno",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 713/713_763_TORRE_3P_2_NICHOS_MICROONDAS_700MM_A3_PREMIUM_REV006.pdf"
+  ],
+  "origem": "713_763_TORRE_3P_2_NICHOS_MICROONDAS_700MM_A3_PREMIUM_REV006.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "LIN 714",
+  "codigos": [
+   "LIN 714/221",
+   "LIN 714/222",
+   "LIN 714/309"
+  ],
+  "descricao": "Torre 70cm 2 portas fechadas + 2 gavetas + 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 714-764-768/714_764_768_TORRE_2P_2G_1_GAVETÃO_700MM_PREMIUM_REV001.pdf"
+  ],
+  "origem": "714_764_768_TORRE_2P_2G_1_GAVETÃO_700MM_PREMIUM_REV001.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "INO 714",
+  "codigos": [
+   "INO 714/834",
+   "INO 714/835"
+  ],
+  "descricao": "Torre 70cm 2 portas alumínio inox com vidro Reflecta Bronze + 2 gavetas + 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 714-764-768/714_764_768_TORRE_2P_2G_1_GAVETÃO_700MM_PREMIUM_REV001.pdf"
+  ],
+  "origem": "714_764_768_TORRE_2P_2G_1_GAVETÃO_700MM_PREMIUM_REV001.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea)"
+ },
+ {
+  "codigo": "INO 721",
+  "codigos": [
+   "INO 721/846",
+   "INO 721/847"
+  ],
+  "descricao": "Torre 70cm 2 portas alumínio inox com vidro canelado + 2 gavetas + 1 gavetão",
+  "fabrica": "Luciane Móveis",
+  "unidade": "Matriz",
+  "linha": "Cozinha Linea",
+  "categoria": "Torres e Paneleiros",
+  "fotos": [],
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/LIN 714-764-768/714_764_768_TORRE_2P_2G_1_GAVETÃO_700MM_PREMIUM_REV001.pdf"
+  ],
+  "origem": "714_764_768_TORRE_2P_2G_1_GAVETÃO_700MM_PREMIUM_REV001.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz, Cozinha Linea); esquema do modelo base INO 714 (mesma estrutura, muda só o vidro da porta)"
  }
 ];
