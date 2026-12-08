@@ -3119,8 +3119,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Duna",
   "categoria": "Balcões",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 3823/AUR_3823_BANCADA_PARA_ILHA_1_LADO_RETO_1440MM_MÓDULOS.pdf"
+  ],
+  "origem": "AUR_3823_BANCADA_PARA_ILHA_1_LADO_RETO_1440MM_MÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz; PDF genérico do modelo 3823, sem nome de linha)"
  },
  {
   "codigo": "DUN 3806",
@@ -3133,8 +3135,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Duna",
   "categoria": "Balcões",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 3806/AUR_3806_BANCADA_PARA_ILHA_1640MMMÓDULOS.pdf"
+  ],
+  "origem": "AUR_3806_BANCADA_PARA_ILHA_1640MMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz; PDF genérico do modelo 3806, sem nome de linha)"
  },
  {
   "codigo": "DUN 5404",
@@ -3267,8 +3271,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Duna",
   "categoria": "Armários",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/DUN 3866/3866_ARM_NICHO_60CMMÓDULOS.pdf"
+  ],
+  "origem": "3866_ARM_NICHO_60CMMÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz; PDF genérico do modelo 3866, sem nome de linha)"
  },
  {
   "codigo": "DUN 5409",
@@ -3447,8 +3453,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Aura",
   "categoria": "Balcões",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/AUR 3823/AUR_3823_BANCADA_PARA_ILHA_1_LADO_RETO_1440MM_MÓDULOS.pdf"
+  ],
+  "origem": "AUR_3823_BANCADA_PARA_ILHA_1_LADO_RETO_1440MM_MÓDULOS.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz; PDF genérico do modelo 3823, sem nome de linha)"
  },
  {
   "codigo": "AUR 3806",
