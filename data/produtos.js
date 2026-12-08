@@ -2021,8 +2021,10 @@ window.PRODUTOS = [
   "linha": "Cozinha Slim",
   "categoria": "Balcões",
   "fotos": [],
-  "esquemas": [],
-  "origem": ""
+  "esquemas": [
+   "midia/Luciane Móveis/Matriz/SLI 0533/0533_BALCAO_40CM_3G.pdf"
+  ],
+  "origem": "0533_BALCAO_40CM_3G.pdf: arquivo oficial da fábrica enviado pela loja em 08/12/2026 (Luciane Móveis Matriz; PDF cita Slim e Vitra)"
  },
  {
   "codigo": "SLI 0502",
